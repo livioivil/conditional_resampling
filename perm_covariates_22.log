@@ -1,892 +1,1004 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.24 (TeX Live 2022) (preloaded format=pdflatex 2022.4.6)  16 MAY 2022 12:45
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (MiKTeX 24.4) (preloaded format=pdflatex 2026.5.18)  17 SEP 2026 17:58
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**perm_covariates_22.tex
-(./perm_covariates_22.tex
-LaTeX2e <2021-11-15> patch level 1
-L3 programming layer <2022-02-24>
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamer.cls
-Document Class: beamer 2022/02/08 v3.66 A class for typesetting presentations
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbasemodes.sty
-(c:/texlive/2022/texmf-dist/tex/latex/etoolbox/etoolbox.sty
-Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
-\etb@tempcnta=\count185
-)
-\beamer@tempbox=\box50
-\beamer@tempcount=\count186
-\c@beamerpauses=\count187
+**./perm_covariates_22.tex
+(perm_covariates_22.tex
+LaTeX2e <2024-11-01>
+L3 programming layer <2024-11-02>
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamer.cls
+Document Class: beamer 2024/01/06 v3.71 A class for typesetting presentations
 
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbasedecode.sty
-\beamer@slideinframe=\count188
-\beamer@minimum=\count189
-\beamer@decode@box=\box51
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasemodes.
+sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count196
 )
-\beamer@commentbox=\box52
-\beamer@modecount=\count190
+\beamer@tempbox=\box52
+\beamer@tempcount=\count197
+\c@beamerpauses=\count198
+
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasedecode
+.sty
+\beamer@slideinframe=\count199
+\beamer@minimum=\count266
+\beamer@decode@box=\box53
 )
-(c:/texlive/2022/texmf-dist/tex/generic/iftex/iftex.sty
+\beamer@commentbox=\box54
+\beamer@modecount=\count267
+)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
 Package: iftex 2022/02/03 v1.0f TeX engine tests
 )
-\headdp=\dimen138
-\footheight=\dimen139
-\sidebarheight=\dimen140
-\beamer@tempdim=\dimen141
-\beamer@finalheight=\dimen142
-\beamer@animht=\dimen143
-\beamer@animdp=\dimen144
-\beamer@animwd=\dimen145
-\beamer@leftmargin=\dimen146
-\beamer@rightmargin=\dimen147
-\beamer@leftsidebar=\dimen148
-\beamer@rightsidebar=\dimen149
-\beamer@boxsize=\dimen150
-\beamer@vboxoffset=\dimen151
-\beamer@descdefault=\dimen152
-\beamer@descriptionwidth=\dimen153
-\beamer@lastskip=\skip47
-\beamer@areabox=\box53
-\beamer@animcurrent=\box54
-\beamer@animshowbox=\box55
-\beamer@sectionbox=\box56
-\beamer@logobox=\box57
-\beamer@linebox=\box58
-\beamer@sectioncount=\count191
-\beamer@subsubsectionmax=\count192
-\beamer@subsectionmax=\count193
-\beamer@sectionmax=\count194
-\beamer@totalheads=\count195
-\beamer@headcounter=\count196
-\beamer@partstartpage=\count197
-\beamer@sectionstartpage=\count198
-\beamer@subsectionstartpage=\count199
-\beamer@animationtempa=\count266
-\beamer@animationtempb=\count267
-\beamer@xpos=\count268
-\beamer@ypos=\count269
-\beamer@ypos@offset=\count270
-\beamer@showpartnumber=\count271
-\beamer@currentsubsection=\count272
-\beamer@coveringdepth=\count273
-\beamer@sectionadjust=\count274
-\beamer@toclastsection=\count275
-\beamer@tocsectionnumber=\count276
+\headdp=\dimen141
+\footheight=\dimen142
+\sidebarheight=\dimen143
+\beamer@tempdim=\dimen144
+\beamer@finalheight=\dimen145
+\beamer@animht=\dimen146
+\beamer@animdp=\dimen147
+\beamer@animwd=\dimen148
+\beamer@leftmargin=\dimen149
+\beamer@rightmargin=\dimen150
+\beamer@leftsidebar=\dimen151
+\beamer@rightsidebar=\dimen152
+\beamer@boxsize=\dimen153
+\beamer@vboxoffset=\dimen154
+\beamer@descdefault=\dimen155
+\beamer@descriptionwidth=\dimen156
+\beamer@lastskip=\skip49
+\beamer@areabox=\box55
+\beamer@animcurrent=\box56
+\beamer@animshowbox=\box57
+\beamer@sectionbox=\box58
+\beamer@logobox=\box59
+\beamer@linebox=\box60
+\beamer@sectioncount=\count268
+\beamer@subsubsectionmax=\count269
+\beamer@subsectionmax=\count270
+\beamer@sectionmax=\count271
+\beamer@totalheads=\count272
+\beamer@headcounter=\count273
+\beamer@partstartpage=\count274
+\beamer@sectionstartpage=\count275
+\beamer@subsectionstartpage=\count276
+\beamer@animationtempa=\count277
+\beamer@animationtempb=\count278
+\beamer@xpos=\count279
+\beamer@ypos=\count280
+\beamer@ypos@offset=\count281
+\beamer@showpartnumber=\count282
+\beamer@currentsubsection=\count283
+\beamer@coveringdepth=\count284
+\beamer@sectionadjust=\count285
+\beamer@toclastsection=\count286
+\beamer@tocsectionnumber=\count287
 
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbaseoptions.sty
-(c:/texlive/2022/texmf-dist/tex/latex/graphics/keyval.sty
-Package: keyval 2014/10/28 v1.15 key=value parser (DPC)
-\KV@toks@=\toks16
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseoption
+s.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
 ))
-\beamer@paperwidth=\skip48
-\beamer@paperheight=\skip49
+\beamer@paperwidth=\skip50
+\beamer@paperheight=\skip51
 
-(c:/texlive/2022/texmf-dist/tex/latex/geometry/geometry.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
 Package: geometry 2020/01/02 v5.9 Page Geometry
 
-(c:/texlive/2022/texmf-dist/tex/generic/iftex/ifvtex.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 )
-\Gm@cnth=\count277
-\Gm@cntv=\count278
-\c@Gm@tempcnt=\count279
-\Gm@bindingoffset=\dimen154
-\Gm@wd@mp=\dimen155
-\Gm@odd@mp=\dimen156
-\Gm@even@mp=\dimen157
-\Gm@layoutwidth=\dimen158
-\Gm@layoutheight=\dimen159
-\Gm@layouthoffset=\dimen160
-\Gm@layoutvoffset=\dimen161
-\Gm@dimlist=\toks17
-)
-(c:/texlive/2022/texmf-dist/tex/latex/pgf/math/pgfmath.sty
-(c:/texlive/2022/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
-\pgfutil@everybye=\toks18
-\pgfutil@tempdima=\dimen162
-\pgfutil@tempdimb=\dimen163
+\Gm@cnth=\count288
+\Gm@cntv=\count289
+\c@Gm@tempcnt=\count290
+\Gm@bindingoffset=\dimen157
+\Gm@wd@mp=\dimen158
+\Gm@odd@mp=\dimen159
+\Gm@even@mp=\dimen160
+\Gm@layoutwidth=\dimen161
+\Gm@layoutheight=\dimen162
+\Gm@layouthoffset=\dimen163
+\Gm@layoutvoffset=\dimen164
+\Gm@dimlist=\toks18
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/utilities/pgfutil-common-lists.tex)
-) (c:/texlive/2022/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
-\pgfutil@abb=\box59
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.st
+y
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
+-common.tex
+\pgfutil@everybye=\toks19
+\pgfutil@tempdima=\dimen165
+\pgfutil@tempdimb=\dimen166
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/pgf.revision.tex)
-Package: pgfrcs 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
+-latex.def
+\pgfutil@abb=\box61
+)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.
+code.tex
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
+Package: pgfrcs 2023-01-15 v3.1.10 (3.1.10)
 ))
-(c:/texlive/2022/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
-\pgfkeys@pathtoks=\toks19
-\pgfkeys@temptoks=\toks20
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.s
+ty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+.code.tex
+\pgfkeys@pathtoks=\toks20
+\pgfkeys@temptoks=\toks21
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/utilities/pgfkeysfiltered.code.tex
-\pgfkeys@tmptoks=\toks21
-))) (c:/texlive/2022/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex
-\pgf@x=\dimen164
-\pgf@xa=\dimen165
-\pgf@xb=\dimen166
-\pgf@xc=\dimen167
-\pgf@y=\dimen168
-\pgf@ya=\dimen169
-\pgf@yb=\dimen170
-\pgf@yc=\dimen171
-\c@pgf@counta=\count280
-\c@pgf@countb=\count281
-\c@pgf@countc=\count282
-\c@pgf@countd=\count283
-)
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
-\pgfmath@dimen=\dimen172
-\pgfmath@count=\count284
-\pgfmath@box=\box60
-\pgfmath@toks=\toks22
-\pgfmath@stack@operand=\toks23
-\pgfmath@stack@operation=\toks24
-)
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code.te
-x)
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonometric
-.code.tex)
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.code.t
-ex)
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison.co
-de.tex)
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.tex
-)
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code.te
-x)
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex
-)
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerarithm
-etics.code.tex)))
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
-\c@pgfmathroundto@lastzeros=\count285
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+libraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks22
 )))
-(c:/texlive/2022/texmf-dist/tex/latex/base/size11.clo
-File: size11.clo 2021/10/04 v1.4n Standard LaTeX file (size option)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code
+.tex
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.
+code.tex
+\pgf@x=\dimen167
+\pgf@xa=\dimen168
+\pgf@xb=\dimen169
+\pgf@xc=\dimen170
+\pgf@y=\dimen171
+\pgf@ya=\dimen172
+\pgf@yb=\dimen173
+\pgf@yc=\dimen174
+\c@pgf@counta=\count291
+\c@pgf@countb=\count292
+\c@pgf@countc=\count293
+\c@pgf@countd=\count294
 )
-(c:/texlive/2022/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
-(c:/texlive/2022/texmf-dist/tex/latex/graphics/graphicx.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparse
+r.code.tex
+\pgfmath@dimen=\dimen175
+\pgfmath@count=\count295
+\pgfmath@box=\box62
+\pgfmath@toks=\toks23
+\pgfmath@stack@operand=\toks24
+\pgfmath@stack@operation=\toks25
+)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.code.tex)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.basic.code.tex)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.trigonometric.code.tex)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.random.code.tex)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.comparison.code.tex)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.base.code.tex)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.round.code.tex)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.misc.code.tex)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.integerarithmetics.code.tex)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.
+code.tex)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat
+.code.tex
+\c@pgfmathroundto@lastzeros=\count296
+)))
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo
+File: size11.clo 2024/06/29 v1.4n Standard LaTeX file (size option)
+)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.
+sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
 Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
 
-(c:/texlive/2022/texmf-dist/tex/latex/graphics/graphics.sty
-Package: graphics 2021/03/04 v1.4d Standard LaTeX Graphics (DPC,SPQR)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
 
-(c:/texlive/2022/texmf-dist/tex/latex/graphics/trig.sty
-Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
 )
-(c:/texlive/2022/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
-Package graphics Info: Driver file: pdftex.def on input line 107.
+Package graphics Info: Driver file: pdftex.def on input line 106.
 
-(c:/texlive/2022/texmf-dist/tex/latex/graphics-def/pdftex.def
-File: pdftex.def 2020/10/05 v1.2a Graphics/color driver for pdftex
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2024/04/13 v1.2c Graphics/color driver for pdftex
 ))
-\Gin@req@height=\dimen173
-\Gin@req@width=\dimen174
+\Gin@req@height=\dimen176
+\Gin@req@width=\dimen177
 )
-(c:/texlive/2022/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
-Package: pgfsys 2021/05/15 v3.1.9a (3.1.9a)
-
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex)
-\pgf@x=\dimen175
-\pgf@y=\dimen176
-\pgf@xa=\dimen177
-\pgf@ya=\dimen178
-\pgf@xb=\dimen179
-\pgf@yb=\dimen180
-\pgf@xc=\dimen181
-\pgf@yc=\dimen182
-\pgf@xd=\dimen183
-\pgf@yd=\dimen184
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.
+sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s.code.tex
+Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
+\pgf@x=\dimen178
+\pgf@y=\dimen179
+\pgf@xa=\dimen180
+\pgf@ya=\dimen181
+\pgf@xb=\dimen182
+\pgf@yb=\dimen183
+\pgf@xc=\dimen184
+\pgf@yc=\dimen185
+\pgf@xd=\dimen186
+\pgf@yd=\dimen187
 \w@pgf@writea=\write3
 \r@pgf@reada=\read2
-\c@pgf@counta=\count286
-\c@pgf@countb=\count287
-\c@pgf@countc=\count288
-\c@pgf@countd=\count289
-\t@pgf@toka=\toks25
-\t@pgf@tokb=\toks26
-\t@pgf@tokc=\toks27
-\pgf@sys@id@count=\count290
+\c@pgf@counta=\count297
+\c@pgf@countb=\count298
+\c@pgf@countc=\count299
+\c@pgf@countd=\count300
+\t@pgf@toka=\toks26
+\t@pgf@tokb=\toks27
+\t@pgf@tokc=\toks28
+\pgf@sys@id@count=\count301
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
-File: pgf.cfg 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.c
+fg
+File: pgf.cfg 2023-01-15 v3.1.10 (3.1.10)
 )
 Driver file for pgf: pgfsys-pdftex.def
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
-File: pgfsys-pdftex.def 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s-pdftex.def
+File: pgfsys-pdftex.def 2023-01-15 v3.1.10 (3.1.10)
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def
-File: pgfsys-common-pdf.def 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s-common-pdf.def
+File: pgfsys-common-pdf.def 2023-01-15 v3.1.10 (3.1.10)
 )))
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
-File: pgfsyssoftpath.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgfsyssoftpath@smallbuffer@items=\count291
-\pgfsyssoftpath@bigbuffer@items=\count292
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+ssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfsyssoftpath@smallbuffer@items=\count302
+\pgfsyssoftpath@bigbuffer@items=\count303
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
-File: pgfsysprotocol.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)) (c:/texlive/2022/texmf-dist/tex/latex/xcolor/xcolor.sty
-Package: xcolor 2021/10/31 v2.13 LaTeX color extensions (UK)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+sprotocol.code.tex
+File: pgfsysprotocol.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
 
-(c:/texlive/2022/texmf-dist/tex/latex/graphics-cfg/color.cfg
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
-Package xcolor Info: Driver file: pdftex.def on input line 227.
-
-(c:/texlive/2022/texmf-dist/tex/latex/colortbl/colortbl.sty
-Package: colortbl 2020/01/04 v1.0e Color table columns (DPC)
-
-(c:/texlive/2022/texmf-dist/tex/latex/tools/array.sty
-Package: array 2021/10/04 v2.5f Tabular extension package (FMi)
-\col@sep=\dimen185
-\ar@mcellbox=\box61
-\extrarowheight=\dimen186
-\NC@list=\toks28
-\extratabsurround=\skip50
-\backup@length=\skip51
-\ar@cellbox=\box62
-)
-\everycr=\toks29
-\minrowclearance=\skip52
-)
-\rownum=\count293
-Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1352.
-Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1356.
-Package xcolor Info: Model `RGB' extended on input line 1368.
-Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1370.
-Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1371.
-Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1372.
-Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1373.
-Package xcolor Info: Model `Gray' substituted by `gray' on input line 1374.
-Package xcolor Info: Model `wave' substituted by `hsb' on input line 1375.
-
-(c:/texlive/2022/texmf-dist/tex/latex/graphics/dvipsnam.def
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\dvipsnam.def
 File: dvipsnam.def 2016/06/17 v3.0m Driver-dependent file (DPC,SPQR)
-))
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
-Package: pgfcore 2021/05/15 v3.1.9a (3.1.9a)
+) (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.sty
+Package: colortbl 2024/07/06 v1.0i Color table columns (DPC)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+Package: array 2024/10/17 v2.6g Tabular extension package (FMi)
+\col@sep=\dimen188
+\ar@mcellbox=\box63
+\extrarowheight=\dimen189
+\NC@list=\toks29
+\extratabsurround=\skip52
+\backup@length=\skip53
+\ar@cellbox=\box64
+)
+\everycr=\toks30
+\minrowclearance=\skip54
+\rownum=\count304
+)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+e.code.tex
+Package: pgfcore 2023-01-15 v3.1.10 (3.1.10)
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex)
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex
-File: pgfcorepoints.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@picminx=\dimen187
-\pgf@picmaxx=\dimen188
-\pgf@picminy=\dimen189
-\pgf@picmaxy=\dimen190
-\pgf@pathminx=\dimen191
-\pgf@pathmaxx=\dimen192
-\pgf@pathminy=\dimen193
-\pgf@pathmaxy=\dimen194
-\pgf@xx=\dimen195
-\pgf@xy=\dimen196
-\pgf@yx=\dimen197
-\pgf@yy=\dimen198
-\pgf@zx=\dimen199
-\pgf@zy=\dimen256
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.
+tex)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epoints.code.tex
+File: pgfcorepoints.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@picminx=\dimen190
+\pgf@picmaxx=\dimen191
+\pgf@picminy=\dimen192
+\pgf@picmaxy=\dimen193
+\pgf@pathminx=\dimen194
+\pgf@pathmaxx=\dimen195
+\pgf@pathminy=\dimen196
+\pgf@pathmaxy=\dimen197
+\pgf@xx=\dimen198
+\pgf@xy=\dimen199
+\pgf@yx=\dimen256
+\pgf@yy=\dimen257
+\pgf@zx=\dimen258
+\pgf@zy=\dimen259
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.cod
-e.tex
-File: pgfcorepathconstruct.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@path@lastx=\dimen257
-\pgf@path@lasty=\dimen258
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@path@lastx=\dimen260
+\pgf@path@lasty=\dimen261
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code.te
-x
-File: pgfcorepathusage.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@shorten@end@additional=\dimen259
-\pgf@shorten@start@additional=\dimen260
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathusage.code.tex
+File: pgfcorepathusage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@shorten@end@additional=\dimen262
+\pgf@shorten@start@additional=\dimen263
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex
-File: pgfcorescopes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgfpic=\box63
-\pgf@hbox=\box64
-\pgf@layerbox@main=\box65
-\pgf@picture@serial@count=\count294
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+escopes.code.tex
+File: pgfcorescopes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfpic=\box65
+\pgf@hbox=\box66
+\pgf@layerbox@main=\box67
+\pgf@picture@serial@count=\count305
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code
-.tex
-File: pgfcoregraphicstate.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgflinewidth=\dimen261
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+egraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgflinewidth=\dimen264
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformations.c
-ode.tex
-File: pgfcoretransformations.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@pt@x=\dimen262
-\pgf@pt@y=\dimen263
-\pgf@pt@temp=\dimen264
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+etransformations.code.tex
+File: pgfcoretransformations.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@pt@x=\dimen265
+\pgf@pt@y=\dimen266
+\pgf@pt@temp=\dimen267
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
-File: pgfcorequick.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+equick.code.tex
+File: pgfcorequick.code.tex 2023-01-15 v3.1.10 (3.1.10)
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.tex
-File: pgfcoreobjects.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eobjects.code.tex
+File: pgfcoreobjects.code.tex 2023-01-15 v3.1.10 (3.1.10)
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing.co
-de.tex
-File: pgfcorepathprocessing.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2023-01-15 v3.1.10 (3.1.10)
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.tex
-File: pgfcorearrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgfarrowsep=\dimen265
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+earrows.code.tex
+File: pgfcorearrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfarrowsep=\dimen268
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
-File: pgfcoreshade.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@max=\dimen266
-\pgf@sys@shading@range@num=\count295
-\pgf@shadingcount=\count296
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eshade.code.tex
+File: pgfcoreshade.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@max=\dimen269
+\pgf@sys@shading@range@num=\count306
+\pgf@shadingcount=\count307
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
-File: pgfcoreimage.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex
-File: pgfcoreexternal.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgfexternal@startupbox=\box66
-))
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex
-File: pgfcorelayers.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eimage.code.tex
+File: pgfcoreimage.code.tex 2023-01-15 v3.1.10 (3.1.10)
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.code
-.tex
-File: pgfcoretransparency.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eexternal.code.tex
+File: pgfcoreexternal.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfexternal@startupbox=\box68
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.tex
-File: pgfcorepatterns.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-) (c:/texlive/2022/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex
-File: pgfcorerdf.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-))) (c:/texlive/2022/texmf-dist/tex/latex/pgf/utilities/xxcolor.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+elayers.code.tex
+File: pgfcorelayers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+etransparency.code.tex
+File: pgfcoretransparency.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epatterns.code.tex
+File: pgfcorepatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+erdf.code.tex
+File: pgfcorerdf.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\xxcolor.s
+ty
 Package: xxcolor 2003/10/24 ver 0.1
-\XC@nummixins=\count297
-\XC@countmixins=\count298
+\XC@nummixins=\count308
+\XC@countmixins=\count309
 )
-(c:/texlive/2022/texmf-dist/tex/latex/base/atbegshi-ltx.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/base\atbegshi-ltx.sty
 Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
 package with kernel methods
 )
-(c:/texlive/2022/texmf-dist/tex/latex/hyperref/hyperref.sty
-Package: hyperref 2022-02-21 v7.00n Hypertext links for LaTeX
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2024-11-05 v7.01l Hypertext links for LaTeX
 
-(c:/texlive/2022/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
-Package: ltxcmds 2020-05-10 v1.25 LaTeX kernel commands for general use (HO)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
 Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
 )
 
-(c:/texlive/2022/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
 Package pdftexcmds Info: \pdf@primitive is available.
 Package pdftexcmds Info: \pdf@ifprimitive is available.
 Package pdftexcmds Info: \pdfdraftmode found.
-)
-(c:/texlive/2022/texmf-dist/tex/generic/kvsetkeys/kvsetkeys.sty
-Package: kvsetkeys 2019/12/15 v1.18 Key value parser (HO)
-)
-(c:/texlive/2022/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
-Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
-)
-(c:/texlive/2022/texmf-dist/tex/generic/pdfescape/pdfescape.sty
-Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
-)
-(c:/texlive/2022/texmf-dist/tex/latex/hycolor/hycolor.sty
+))
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
 )
-(c:/texlive/2022/texmf-dist/tex/latex/letltxmacro/letltxmacro.sty
-Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
-)
-(c:/texlive/2022/texmf-dist/tex/latex/auxhook/auxhook.sty
-Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
-)
-(c:/texlive/2022/texmf-dist/tex/latex/kvoptions/kvoptions.sty
-Package: kvoptions 2020-10-07 v3.14 Key value format for package options (HO)
-)
-\@linkdim=\dimen267
-\Hy@linkcounter=\count299
-\Hy@pagecounter=\count300
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2023-11-26 v2.56 Cross-referencing by name of section
 
-(c:/texlive/2022/texmf-dist/tex/latex/hyperref/pd1enc.def
-File: pd1enc.def 2022-02-21 v7.00n Hyperref: PDFDocEncoding definition (HO)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count310
+)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen270
+\Hy@linkcounter=\count311
+\Hy@pagecounter=\count312
+ (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2024-11-05 v7.01l Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
 ... no UTF-8 mapping file for font encoding PD1
-)
-(c:/texlive/2022/texmf-dist/tex/generic/intcalc/intcalc.sty
+) (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
-(c:/texlive/2022/texmf-dist/tex/generic/etexcmds/etexcmds.sty
-Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
-)
-\Hy@SavedSpaceFactor=\count301
-
-(c:/texlive/2022/texmf-dist/tex/latex/hyperref/puenc.def
-File: puenc.def 2022-02-21 v7.00n Hyperref: PDF Unicode definition (HO)
+\Hy@SavedSpaceFactor=\count313
+ (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2024-11-05 v7.01l Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
 ... no UTF-8 mapping file for font encoding PU
 )
-Package hyperref Info: Option `bookmarks' set `true' on input line 4018.
-Package hyperref Info: Option `bookmarksopen' set `true' on input line 4018.
-Package hyperref Info: Option `implicit' set `false' on input line 4018.
-Package hyperref Info: Hyper figures OFF on input line 4137.
-Package hyperref Info: Link nesting OFF on input line 4142.
-Package hyperref Info: Hyper index ON on input line 4145.
-Package hyperref Info: Plain pages OFF on input line 4152.
-Package hyperref Info: Backreferencing OFF on input line 4157.
+Package hyperref Info: Option `bookmarks' set `true' on input line 4040.
+Package hyperref Info: Option `bookmarksopen' set `true' on input line 4040.
+Package hyperref Info: Option `implicit' set `false' on input line 4040.
+Package hyperref Info: Hyper figures OFF on input line 4157.
+Package hyperref Info: Link nesting OFF on input line 4162.
+Package hyperref Info: Hyper index ON on input line 4165.
+Package hyperref Info: Plain pages OFF on input line 4172.
+Package hyperref Info: Backreferencing OFF on input line 4177.
 Package hyperref Info: Implicit mode OFF; no redefinition of LaTeX internals.
-Package hyperref Info: Bookmarks ON on input line 4390.
-\c@Hy@tempcnt=\count302
+Package hyperref Info: Bookmarks ON on input line 4424.
+\c@Hy@tempcnt=\count314
 
-(c:/texlive/2022/texmf-dist/tex/latex/url/url.sty
-\Urlmuskip=\muskip16
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip17
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
-LaTeX Info: Redefining \url on input line 4749.
-\XeTeXLinkMargin=\dimen268
+LaTeX Info: Redefining \url on input line 4763.
+\XeTeXLinkMargin=\dimen271
 
-(c:/texlive/2022/texmf-dist/tex/generic/bitset/bitset.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
 
-(c:/texlive/2022/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
 )
 ))
-\Fld@menulength=\count303
-\Field@Width=\dimen269
-\Fld@charsize=\dimen270
-Package hyperref Info: Hyper figures OFF on input line 6027.
-Package hyperref Info: Link nesting OFF on input line 6032.
-Package hyperref Info: Hyper index ON on input line 6035.
-Package hyperref Info: backreferencing OFF on input line 6042.
-Package hyperref Info: Link coloring OFF on input line 6047.
-Package hyperref Info: Link coloring with OCG OFF on input line 6052.
-Package hyperref Info: PDF/A mode OFF on input line 6057.
-LaTeX Info: Redefining \ref on input line 6097.
-LaTeX Info: Redefining \pageref on input line 6101.
-\Hy@abspage=\count304
+\Fld@menulength=\count315
+\Field@Width=\dimen272
+\Fld@charsize=\dimen273
+Package hyperref Info: Hyper figures OFF on input line 6042.
+Package hyperref Info: Link nesting OFF on input line 6047.
+Package hyperref Info: Hyper index ON on input line 6050.
+Package hyperref Info: backreferencing OFF on input line 6057.
+Package hyperref Info: Link coloring OFF on input line 6062.
+Package hyperref Info: Link coloring with OCG OFF on input line 6067.
+Package hyperref Info: PDF/A mode OFF on input line 6072.
+\Hy@abspage=\count316
 
 
 Package hyperref Message: Stopped early.
 
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
- (c:/texlive/2022/texmf-dist/tex/latex/hyperref/hpdftex.def
-File: hpdftex.def 2022-02-21 v7.00n Hyperref driver for pdfTeX
+ (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2024-11-05 v7.01l Hyperref driver for pdfTeX
 
-(c:/texlive/2022/texmf-dist/tex/latex/base/atveryend-ltx.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/base\atveryend-ltx.sty
 Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
 kage
 with kernel methods
 )
-\Fld@listcount=\count305
-\c@bookmark@seq@number=\count306
+\Fld@listcount=\count317
+\c@bookmark@seq@number=\count318
 
-(c:/texlive/2022/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
-Package: rerunfilecheck 2019/12/05 v1.9 Rerun checks for auxiliary files (HO)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
+Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)
 
-(c:/texlive/2022/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty
 Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
-86.
+85.
 ))
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbaserequires.sty
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbasecompatibility.sty)
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbasefont.sty
-(c:/texlive/2022/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaserequir
+es.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasecompat
+ibility.sty)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasefont.s
+ty (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
 Package: amssymb 2013/01/14 v3.01 AMS font symbols
-
-(c:/texlive/2022/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
 Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
-\@emptytoks=\toks30
+\@emptytoks=\toks31
 \symAMSa=\mathgroup4
 \symAMSb=\mathgroup5
 LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
 LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
 (Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
 ))
-(c:/texlive/2022/texmf-dist/tex/latex/sansmathaccent/sansmathaccent.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/sansmathaccent\sansmath
+accent.sty
 Package: sansmathaccent 2020/01/31
 
-(c:/texlive/2022/texmf-dist/tex/latex/koma-script/scrlfile.sty
-Package: scrlfile 2021/11/13 v3.35 KOMA-Script package (file load hooks)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlfile.st
+y
+Package: scrlfile 2024/10/24 v3.43 KOMA-Script package (file load hooks)
 
-(c:/texlive/2022/texmf-dist/tex/latex/koma-script/scrlfile-hook.sty
-Package: scrlfile-hook 2021/11/13 v3.35 KOMA-Script package (using LaTeX hooks)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlfile-ho
+ok.sty
+Package: scrlfile-hook 2024/10/24 v3.43 KOMA-Script package (using LaTeX hooks)
 
 
-(c:/texlive/2022/texmf-dist/tex/latex/koma-script/scrlogo.sty
-Package: scrlogo 2021/11/13 v3.35 KOMA-Script package (logo)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlogo.sty
+Package: scrlogo 2024/10/24 v3.43 KOMA-Script package (logo)
 )))))
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbasetranslator.sty
-(c:/texlive/2022/texmf-dist/tex/latex/translator/translator.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetransl
+ator.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator.s
+ty
 Package: translator 2021-05-31 v1.12d Easy translation of strings in LaTeX
 ))
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbasemisc.sty)
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbasetwoscreens.sty)
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbaseoverlay.sty
-\beamer@argscount=\count307
-\beamer@lastskipcover=\skip53
-\beamer@trivlistdepth=\count308
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasemisc.s
+ty)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetwoscr
+eens.sty)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseoverla
+y.sty
+\beamer@argscount=\count319
+\beamer@lastskipcover=\skip55
+\beamer@trivlistdepth=\count320
 )
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbasetitle.sty)
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbasesection.sty
-\c@lecture=\count309
-\c@part=\count310
-\c@section=\count311
-\c@subsection=\count312
-\c@subsubsection=\count313
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetitle.
+sty)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasesectio
+n.sty
+\c@lecture=\count321
+\c@part=\count322
+\c@section=\count323
+\c@subsection=\count324
+\c@subsubsection=\count325
 )
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbaseframe.sty
-\beamer@framebox=\box67
-\beamer@frametitlebox=\box68
-\beamer@zoombox=\box69
-\beamer@zoomcount=\count314
-\beamer@zoomframecount=\count315
-\beamer@frametextheight=\dimen271
-\c@subsectionslide=\count316
-\beamer@frametopskip=\skip54
-\beamer@framebottomskip=\skip55
-\beamer@frametopskipautobreak=\skip56
-\beamer@framebottomskipautobreak=\skip57
-\beamer@envbody=\toks31
-\framewidth=\dimen272
-\c@framenumber=\count317
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseframe.
+sty
+\beamer@framebox=\box69
+\beamer@frametitlebox=\box70
+\beamer@zoombox=\box71
+\beamer@zoomcount=\count326
+\beamer@zoomframecount=\count327
+\beamer@frametextheight=\dimen274
+\c@subsectionslide=\count328
+\beamer@frametopskip=\skip56
+\beamer@framebottomskip=\skip57
+\beamer@frametopskipautobreak=\skip58
+\beamer@framebottomskipautobreak=\skip59
+\beamer@envbody=\toks32
+\framewidth=\dimen275
+\c@framenumber=\count329
 )
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbaseverbatim.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseverbat
+im.sty
 \beamer@verbatimfileout=\write4
 )
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbaseframesize.sty
-\beamer@splitbox=\box70
-\beamer@autobreakcount=\count318
-\beamer@autobreaklastheight=\dimen273
-\beamer@frametitletoks=\toks32
-\beamer@framesubtitletoks=\toks33
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseframes
+ize.sty
+\beamer@splitbox=\box72
+\beamer@autobreakcount=\count330
+\beamer@autobreaklastheight=\dimen276
+\beamer@frametitletoks=\toks33
+\beamer@framesubtitletoks=\toks34
 )
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbaseframecomponents.sty
-\beamer@footins=\box71
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseframec
+omponents.sty
+\beamer@footins=\box73
 )
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbasecolor.sty)
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbasenotes.sty
-\beamer@frameboxcopy=\box72
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasecolor.
+sty)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasenotes.
+sty
+\beamer@frameboxcopy=\box74
 )
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbasetoc.sty)
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbasetemplates.sty
-\beamer@sbttoks=\toks34
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetoc.st
+y)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetempla
+tes.sty
+\beamer@sbttoks=\toks35
 
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbaseauxtemplates.sty
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbaseboxes.sty
-\bmb@box=\box73
-\bmb@colorbox=\box74
-\bmb@boxwidth=\dimen274
-\bmb@boxheight=\dimen275
-\bmb@prevheight=\dimen276
-\bmb@temp=\dimen277
-\bmb@dima=\dimen278
-\bmb@dimb=\dimen279
-\bmb@prevheight=\dimen280
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseauxtem
+plates.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseboxes.
+sty
+\bmb@box=\box75
+\bmb@colorbox=\box76
+\bmb@boxwidth=\dimen277
+\bmb@boxheight=\dimen278
+\bmb@prevheight=\dimen279
+\bmb@temp=\dimen280
+\bmb@dima=\dimen281
+\bmb@dimb=\dimen282
+\bmb@prevheight=\dimen283
 )
-\beamer@blockheadheight=\dimen281
+\beamer@blockheadheight=\dimen284
 ))
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbaselocalstructure.sty
-(c:/texlive/2022/texmf-dist/tex/latex/tools/enumerate.sty
-Package: enumerate 2015/07/23 v3.00 enumerate extensions (DPC)
-\@enLab=\toks35
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaselocals
+tructure.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/tools\enumerate.sty
+Package: enumerate 2023/07/04 v3.00 enumerate extensions (DPC)
+\@enLab=\toks36
 )
-\beamer@bibiconwidth=\skip58
-\c@figure=\count319
-\c@table=\count320
-\abovecaptionskip=\skip59
-\belowcaptionskip=\skip60
+\beamer@bibiconwidth=\skip60
+\c@figure=\count331
+\c@table=\count332
+\abovecaptionskip=\skip61
+\belowcaptionskip=\skip62
 )
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbasenavigation.sty
-\beamer@section@min@dim=\dimen282
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasenaviga
+tion.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasenaviga
+tionsymbols.tex)
+\beamer@section@min@dim=\dimen285
 )
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbasetheorems.sty
-(c:/texlive/2022/texmf-dist/tex/latex/amsmath/amsmath.sty
-Package: amsmath 2021/10/15 v2.17l AMS math features
-\@mathmargin=\skip61
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetheore
+ms.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2024/11/05 v2.17t AMS math features
+\@mathmargin=\skip63
 
 For additional information on amsmath, use the `?' option.
-(c:/texlive/2022/texmf-dist/tex/latex/amsmath/amstext.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
 Package: amstext 2021/08/26 v2.01 AMS text
 
-(c:/texlive/2022/texmf-dist/tex/latex/amsmath/amsgen.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
-\@emptytoks=\toks36
-\ex@=\dimen283
+\@emptytoks=\toks37
+\ex@=\dimen286
 ))
-(c:/texlive/2022/texmf-dist/tex/latex/amsmath/amsbsy.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
-\pmbraise@=\dimen284
+\pmbraise@=\dimen287
 )
-(c:/texlive/2022/texmf-dist/tex/latex/amsmath/amsopn.sty
-Package: amsopn 2021/08/26 v2.02 operator names
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
 )
-\inf@bad=\count321
-LaTeX Info: Redefining \frac on input line 234.
-\uproot@=\count322
-\leftroot@=\count323
-LaTeX Info: Redefining \overline on input line 399.
-\classnum@=\count324
-\DOTSCASE@=\count325
-LaTeX Info: Redefining \ldots on input line 496.
-LaTeX Info: Redefining \dots on input line 499.
-LaTeX Info: Redefining \cdots on input line 620.
-\Mathstrutbox@=\box75
-\strutbox@=\box76
-\big@size=\dimen285
-LaTeX Font Info:    Redeclaring font encoding OML on input line 743.
-LaTeX Font Info:    Redeclaring font encoding OMS on input line 744.
-\macc@depth=\count326
-\c@MaxMatrixCols=\count327
-\dotsspace@=\muskip17
-\c@parentequation=\count328
-\dspbrk@lvl=\count329
-\tag@help=\toks37
-\row@=\count330
-\column@=\count331
-\maxfields@=\count332
-\andhelp@=\toks38
-\eqnshift@=\dimen286
-\alignsep@=\dimen287
-\tagshift@=\dimen288
-\tagwidth@=\dimen289
-\totwidth@=\dimen290
-\lineht@=\dimen291
-\@envbody=\toks39
-\multlinegap=\skip62
-\multlinetaggap=\skip63
-\mathdisplay@stack=\toks40
-LaTeX Info: Redefining \[ on input line 2938.
-LaTeX Info: Redefining \] on input line 2939.
+\inf@bad=\count333
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count334
+\leftroot@=\count335
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count336
+\DOTSCASE@=\count337
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box77
+\strutbox@=\box78
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen288
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count338
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count339
+\dotsspace@=\muskip18
+\c@parentequation=\count340
+\dspbrk@lvl=\count341
+\tag@help=\toks38
+\row@=\count342
+\column@=\count343
+\maxfields@=\count344
+\andhelp@=\toks39
+\eqnshift@=\dimen289
+\alignsep@=\dimen290
+\tagshift@=\dimen291
+\tagwidth@=\dimen292
+\totwidth@=\dimen293
+\lineht@=\dimen294
+\@envbody=\toks40
+\multlinegap=\skip64
+\multlinetaggap=\skip65
+\mathdisplay@stack=\toks41
+LaTeX Info: Redefining \[ on input line 2953.
+LaTeX Info: Redefining \] on input line 2954.
 )
-(c:/texlive/2022/texmf-dist/tex/latex/amscls/amsthm.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/amscls\amsthm.sty
 Package: amsthm 2020/05/29 v2.20.6
-\thm@style=\toks41
-\thm@bodyfont=\toks42
-\thm@headfont=\toks43
-\thm@notefont=\toks44
-\thm@headpunct=\toks45
-\thm@preskip=\skip64
-\thm@postskip=\skip65
-\thm@headsep=\skip66
-\dth@everypar=\toks46
+\thm@style=\toks42
+\thm@bodyfont=\toks43
+\thm@headfont=\toks44
+\thm@notefont=\toks45
+\thm@headpunct=\toks46
+\thm@preskip=\skip66
+\thm@postskip=\skip67
+\thm@headsep=\skip68
+\dth@everypar=\toks47
 )
-\c@theorem=\count333
+\c@theorem=\count345
 )
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerbasethemes.sty))
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerthemedefault.sty
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerfontthemedefault.sty)
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamercolorthemedefault.sty)
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerinnerthemedefault.sty
-\beamer@dima=\dimen292
-\beamer@dimb=\dimen293
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasethemes
+.sty))
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerthemedefau
+lt.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerfontthemed
+efault.sty)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamercolortheme
+default.sty)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerinnertheme
+default.sty
+\beamer@dima=\dimen295
+\beamer@dimb=\dimen296
 )
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerouterthemedefault.sty)))
-(c:/texlive/2022/texmf-dist/tex/generic/babel/babel.sty
-Package: babel 2022/02/26 3.73 The Babel package
-\babel@savecnt=\count334
-\U@D=\dimen294
-\l@unhyphenated=\language87
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beameroutertheme
+default.sty)))
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+Package: babel 2024/11/08 v24.13 The multilingual framework for pdfLaTeX, LuaLa
+TeX and XeLaTeX
+\babel@savecnt=\count346
+\U@D=\dimen297
+\l@unhyphenated=\language79
 
-(c:/texlive/2022/texmf-dist/tex/generic/babel/txtbabel.def)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
 \bbl@readstream=\read3
-LaTeX Info: Redefining \textlatin on input line 3969.
-\bbl@dirlevel=\count335
+LaTeX Info: Redefining \textlatin on input line 3835.
+\bbl@dirlevel=\count347
 
-(c:/texlive/2022/texmf-dist/tex/generic/babel-english/english.ldf
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
+ babel
+)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/babel-english\english.l
+df
 Language: english 2017/06/06 v3.3r English support from the babel system
 Package babel Info: Hyphen rules for 'canadian' set to \l@english
 (babel)             (\language0). Reported on input line 102.
 Package babel Info: Hyphen rules for 'australian' set to \l@ukenglish
-(babel)             (\language21). Reported on input line 105.
+(babel)             (\language73). Reported on input line 105.
 Package babel Info: Hyphen rules for 'newzealand' set to \l@ukenglish
-(babel)             (\language21). Reported on input line 108.
+(babel)             (\language73). Reported on input line 108.
 ))
-(c:/texlive/2022/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
-(c:/texlive/2022/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
-Package: pgf 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/en\babel
+-english.tex
+Package babel Info: Importing font and identification data for english
+(babel)             from babel-en.ini. Reported on input line 11.
+)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.
+sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
+Package: pgf 2023-01-15 v3.1.10 (3.1.10)
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
-File: pgfmoduleshapes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgfnodeparttextbox=\box77
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+shapes.code.tex
+File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfnodeparttextbox=\box79
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
-File: pgfmoduleplot.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+plot.code.tex
+File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
 )
-(c:/texlive/2022/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.st
-y
-Package: pgfcomp-version-0-65 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@nodesepstart=\dimen295
-\pgf@nodesepend=\dimen296
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
+mp-version-0-65.sty
+Package: pgfcomp-version-0-65 2023-01-15 v3.1.10 (3.1.10)
+\pgf@nodesepstart=\dimen298
+\pgf@nodesepend=\dimen299
 )
-(c:/texlive/2022/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18.st
-y
-Package: pgfcomp-version-1-18 2021/05/15 v3.1.9a (3.1.9a)
-)) (c:/texlive/2022/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
-Package: pgffor 2021/05/15 v3.1.9a (3.1.9a)
-
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex)
-\pgffor@iter=\dimen297
-\pgffor@skip=\dimen298
-\pgffor@stack=\toks47
-\pgffor@toks=\toks48
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
+mp-version-1-18.sty
+Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
 ))
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
-Package: tikz 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.st
+y
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.
+code.tex
+Package: pgffor 2023-01-15 v3.1.10 (3.1.10)
+\pgffor@iter=\dimen300
+\pgffor@skip=\dimen301
+\pgffor@stack=\toks48
+\pgffor@toks=\toks49
+))
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z\tikz.code.tex
+Package: tikz 2023-01-15 v3.1.10 (3.1.10)
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.co
-de.tex
-File: pgflibraryplothandlers.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@plot@mark@count=\count336
-\pgfplotmarksize=\dimen299
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+aryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@plot@mark@count=\count348
+\pgfplotmarksize=\dimen302
 )
-\tikz@lastx=\dimen300
-\tikz@lasty=\dimen301
-\tikz@lastxsaved=\dimen302
-\tikz@lastysaved=\dimen303
-\tikz@lastmovetox=\dimen304
-\tikz@lastmovetoy=\dimen305
-\tikzleveldistance=\dimen306
-\tikzsiblingdistance=\dimen307
-\tikz@figbox=\box78
-\tikz@figbox@bg=\box79
-\tikz@tempbox=\box80
-\tikz@tempbox@bg=\box81
-\tikztreelevel=\count337
-\tikznumberofchildren=\count338
-\tikznumberofcurrentchild=\count339
-\tikz@fig@count=\count340
+\tikz@lastx=\dimen303
+\tikz@lasty=\dimen304
+\tikz@lastxsaved=\dimen305
+\tikz@lastysaved=\dimen306
+\tikz@lastmovetox=\dimen307
+\tikz@lastmovetoy=\dimen308
+\tikzleveldistance=\dimen309
+\tikzsiblingdistance=\dimen310
+\tikz@figbox=\box80
+\tikz@figbox@bg=\box81
+\tikz@tempbox=\box82
+\tikz@tempbox@bg=\box83
+\tikztreelevel=\count349
+\tikznumberofchildren=\count350
+\tikznumberofcurrentchild=\count351
+\tikz@fig@count=\count352
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
-File: pgfmodulematrix.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgfmatrixcurrentrow=\count341
-\pgfmatrixcurrentcolumn=\count342
-\pgf@matrix@numberofcolumns=\count343
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+matrix.code.tex
+File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfmatrixcurrentrow=\count353
+\pgfmatrixcurrentcolumn=\count354
+\pgf@matrix@numberofcolumns=\count355
 )
-\tikz@expandcount=\count344
+\tikz@expandcount=\count356
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
-brarytopaths.code.tex
-File: tikzlibrarytopaths.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
 )))
-(c:/texlive/2022/texmf-dist/tex/latex/comment/comment.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/comment\comment.sty
 \CommentStream=\write5
 
 Excluding comment 'comment')
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
-braryshapes.code.tex
-File: tikzlibraryshapes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibraryshapes.code.tex
+File: tikzlibraryshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
-braryshapes.geometric.code.tex
-File: tikzlibraryshapes.geometric.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibraryshapes.geometric.code.tex
+File: tikzlibraryshapes.geometric.code.tex 2023-01-15 v3.1.10 (3.1.10)
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshapes.g
-eometric.code.tex
-File: pgflibraryshapes.geometric.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
+pgflibraryshapes.geometric.code.tex
+File: pgflibraryshapes.geometric.code.tex 2023-01-15 v3.1.10 (3.1.10)
 ))
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
-braryshapes.misc.code.tex
-File: tikzlibraryshapes.misc.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibraryshapes.misc.code.tex
+File: tikzlibraryshapes.misc.code.tex 2023-01-15 v3.1.10 (3.1.10)
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshapes.m
-isc.code.tex
-File: pgflibraryshapes.misc.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
+pgflibraryshapes.misc.code.tex
+File: pgflibraryshapes.misc.code.tex 2023-01-15 v3.1.10 (3.1.10)
 ))
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
-braryshapes.symbols.code.tex
-File: tikzlibraryshapes.symbols.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibraryshapes.symbols.code.tex
+File: tikzlibraryshapes.symbols.code.tex 2023-01-15 v3.1.10 (3.1.10)
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshapes.s
-ymbols.code.tex
-File: pgflibraryshapes.symbols.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
+pgflibraryshapes.symbols.code.tex
+File: pgflibraryshapes.symbols.code.tex 2023-01-15 v3.1.10 (3.1.10)
 ))
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
-braryshapes.arrows.code.tex
-File: tikzlibraryshapes.arrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibraryshapes.arrows.code.tex
+File: tikzlibraryshapes.arrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshapes.a
-rrows.code.tex
-File: pgflibraryshapes.arrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
+pgflibraryshapes.arrows.code.tex
+File: pgflibraryshapes.arrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
 ))
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
-braryshapes.callouts.code.tex
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshapes.c
-allouts.code.tex))
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
-braryshapes.multipart.code.tex
-File: tikzlibraryshapes.multipart.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibraryshapes.callouts.code.tex
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
+pgflibraryshapes.callouts.code.tex))
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibraryshapes.multipart.code.tex
+File: tikzlibraryshapes.multipart.code.tex 2023-01-15 v3.1.10 (3.1.10)
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshapes.m
-ultipart.code.tex
-File: pgflibraryshapes.multipart.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgfnodepartlowerbox=\box82
-\pgfnodeparttwobox=\box83
-\pgfnodepartthreebox=\box84
-\pgfnodepartfourbox=\box85
-\pgfnodeparttwentybox=\box86
-\pgfnodepartnineteenbox=\box87
-\pgfnodeparteighteenbox=\box88
-\pgfnodepartseventeenbox=\box89
-\pgfnodepartsixteenbox=\box90
-\pgfnodepartfifteenbox=\box91
-\pgfnodepartfourteenbox=\box92
-\pgfnodepartthirteenbox=\box93
-\pgfnodeparttwelvebox=\box94
-\pgfnodepartelevenbox=\box95
-\pgfnodeparttenbox=\box96
-\pgfnodepartninebox=\box97
-\pgfnodeparteightbox=\box98
-\pgfnodepartsevenbox=\box99
-\pgfnodepartsixbox=\box100
-\pgfnodepartfivebox=\box101
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
+pgflibraryshapes.multipart.code.tex
+File: pgflibraryshapes.multipart.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfnodepartlowerbox=\box84
+\pgfnodeparttwobox=\box85
+\pgfnodepartthreebox=\box86
+\pgfnodepartfourbox=\box87
+\pgfnodeparttwentybox=\box88
+\pgfnodepartnineteenbox=\box89
+\pgfnodeparteighteenbox=\box90
+\pgfnodepartseventeenbox=\box91
+\pgfnodepartsixteenbox=\box92
+\pgfnodepartfifteenbox=\box93
+\pgfnodepartfourteenbox=\box94
+\pgfnodepartthirteenbox=\box95
+\pgfnodeparttwelvebox=\box96
+\pgfnodepartelevenbox=\box97
+\pgfnodeparttenbox=\box98
+\pgfnodepartninebox=\box99
+\pgfnodeparteightbox=\box100
+\pgfnodepartsevenbox=\box101
+\pgfnodepartsixbox=\box102
+\pgfnodepartfivebox=\box103
 )))
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
-braryarrows.code.tex
-File: tikzlibraryarrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibraryarrows.code.tex
+File: tikzlibraryarrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.code.tex
-File: pgflibraryarrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\arrowsize=\dimen308
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+aryarrows.code.tex
+File: pgflibraryarrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\arrowsize=\dimen311
 ))
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
-brarymindmap.code.tex
-File: tikzlibrarymindmap.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibrarymindmap.code.tex
+File: tikzlibrarymindmap.code.tex 2023-01-15 v3.1.10 (3.1.10)
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
-brarytrees.code.tex
-File: tikzlibrarytrees.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibrarytrees.code.tex
+File: tikzlibrarytrees.code.tex 2023-01-15 v3.1.10 (3.1.10)
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
-brarydecorations.code.tex
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/modules/pgfmoduledecorations.code.t
-ex
-\pgfdecoratedcompleteddistance=\dimen309
-\pgfdecoratedremainingdistance=\dimen310
-\pgfdecoratedinputsegmentcompleteddistance=\dimen311
-\pgfdecoratedinputsegmentremainingdistance=\dimen312
-\pgf@decorate@distancetomove=\dimen313
-\pgf@decorate@repeatstate=\count345
-\pgfdecorationsegmentamplitude=\dimen314
-\pgfdecorationsegmentlength=\dimen315
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibrarydecorations.code.tex
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+decorations.code.tex
+\pgfdecoratedcompleteddistance=\dimen312
+\pgfdecoratedremainingdistance=\dimen313
+\pgfdecoratedinputsegmentcompleteddistance=\dimen314
+\pgfdecoratedinputsegmentremainingdistance=\dimen315
+\pgf@decorate@distancetomove=\dimen316
+\pgf@decorate@repeatstate=\count357
+\pgfdecorationsegmentamplitude=\dimen317
+\pgfdecorationsegmentlength=\dimen318
 )
-\tikz@lib@dec@box=\box102
+\tikz@lib@dec@box=\box104
 ))
 \sympureletters=\mathgroup6
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
 (Font)                  OT1/mathkerncmss/m/sl --> OT1/mathkerncmss/bx/sl on inp
 ut line 10.
- (c:/texlive/2022/texmf-dist/tex/latex/tools/bm.sty
-Package: bm 2021/04/25 v1.2e Bold Symbol Support (DPC/FMi)
+
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/tools\bm.sty
+Package: bm 2023/12/19 v1.2f Bold Symbol Support (DPC/FMi)
 \symboldoperators=\mathgroup7
 \symboldletters=\mathgroup8
 \symboldsymbols=\mathgroup9
@@ -896,74 +1008,79 @@ Package bm Info: No bold for \U/msb/m/n, using \pmb.
 \symboldpureletters=\mathgroup10
 LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 149.
 )
-(c:/texlive/2022/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty
-Package: fancyvrb 2021/12/21 4.1b verbatim text (tvz,hv)
-\FV@CodeLineNo=\count346
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/fancyvrb\fancyvrb.sty
+Package: fancyvrb 2024/01/20 4.5c verbatim text (tvz,hv)
+\FV@CodeLineNo=\count358
 \FV@InFile=\read4
-\FV@TabBox=\box103
-\c@FancyVerbLine=\count347
-\FV@StepNumber=\count348
+\FV@TabBox=\box105
+\c@FancyVerbLine=\count359
+\FV@StepNumber=\count360
 \FV@OutFile=\write6
 )
-(c:/texlive/2022/texmf-dist/tex/latex/arydshln/arydshln.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/arydshln\arydshln.sty
 Package: arydshln 2019/02/21 v1.76 
-\dashlinedash=\dimen316
-\dashlinegap=\dimen317
-\adl@box=\box104
-\adl@height=\dimen318
-\adl@heightsave=\dimen319
-\adl@depth=\dimen320
-\adl@depthsave=\dimen321
-\adl@finaldepth=\dimen322
-\adl@columns=\count349
-\adl@ncol=\count350
-\adl@currentcolumn=\count351
-\adl@currentcolumnsave=\count352
-\adl@totalheight=\count353
-\adl@totalheightsave=\count354
-\adl@dash=\count355
-\adl@gap=\count356
-\adl@cla=\count357
-\adl@clb=\count358
-\adl@everyvbox=\toks49
-\adl@LTpagetotal=\dimen323
+\dashlinedash=\dimen319
+\dashlinegap=\dimen320
+\adl@box=\box106
+\adl@height=\dimen321
+\adl@heightsave=\dimen322
+\adl@depth=\dimen323
+\adl@depthsave=\dimen324
+\adl@finaldepth=\dimen325
+\adl@columns=\count361
+\adl@ncol=\count362
+\adl@currentcolumn=\count363
+\adl@currentcolumnsave=\count364
+\adl@totalheight=\count365
+\adl@totalheightsave=\count366
+\adl@dash=\count367
+\adl@gap=\count368
+\adl@cla=\count369
+\adl@clb=\count370
+\adl@everyvbox=\toks50
+\adl@LTpagetotal=\dimen326
 )
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
-brarypatterns.code.tex
-File: tikzlibrarypatterns.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibrarypatterns.code.tex
+File: tikzlibrarypatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
 
-(c:/texlive/2022/texmf-dist/tex/generic/pgf/libraries/pgflibrarypatterns.code.t
-ex
-File: pgflibrarypatterns.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)) (c:/texlive/2022/texmf-dist/tex/generic/ulem/ulem.sty
-\UL@box=\box105
-\UL@hyphenbox=\box106
-\UL@skip=\skip67
-\UL@hook=\toks50
-\UL@height=\dimen324
-\UL@pe=\count359
-\UL@pixel=\dimen325
-\ULC@box=\box107
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+arypatterns.code.tex
+File: pgflibrarypatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/ulem\ulem.sty
+\UL@box=\box107
+\UL@hyphenbox=\box108
+\UL@skip=\skip69
+\UL@hook=\toks51
+\UL@height=\dimen327
+\UL@pe=\count371
+\UL@pixel=\dimen328
+\ULC@box=\box109
 Package: ulem 2019/11/18
-\ULdepth=\dimen326
+\ULdepth=\dimen329
 )
-(c:/texlive/2022/texmf-dist/tex/latex/fancybox/fancybox.sty
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/fancybox\fancybox.sty
 Package: fancybox 2010/05/15 1.4
 
 Style option: `fancybox' v1.4 <2010/05/15> (tvz)
-\@fancybox=\box108
-\shadowsize=\dimen327
-\@Sbox=\box109
-\do@VerbBox=\toks51
-\the@fancyput=\toks52
-\this@fancyput=\toks53
-\EndVerbatimTokens=\toks54
+\@fancybox=\box110
+\shadowsize=\dimen330
+\@Sbox=\box111
+\do@VerbBox=\toks52
+\the@fancyput=\toks53
+\this@fancyput=\toks54
+\EndVerbatimTokens=\toks55
 \Verbatim@Outfile=\write7
 \Verbatim@Infile=\read5
-) (c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerfontthemestructurebold.sty
-) (c:/texlive/2022/texmf-dist/tex/latex/beamer/beamercolorthemestructure.sty)
-(c:/texlive/2022/texmf-dist/tex/latex/beamer/beamerinnerthemecircles.sty)
-(c:/texlive/2022/texmf-dist/tex/latex/cmbright/cmbright.sty
+)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerfontthemes
+tructurebold.sty)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamercolortheme
+structure.sty)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerinnertheme
+circles.sty)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/cmbright\cmbright.sty
 Package: cmbright 2005/04/13 v8.1 (WaS)
 LaTeX Font Info:    Redeclaring symbol font `operators' on input line 29.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
@@ -1027,15 +1144,16 @@ LaTeX Info: Redefining \LaTeXe on input line 139.
 LaTeX Font Info:    Trying to load font information for OT1+cmbr on input line 
 144.
 
-(c:/texlive/2022/texmf-dist/tex/latex/cmbright/ot1cmbr.fd
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/cmbright\ot1cmbr.fd
 File: ot1cmbr.fd 2005/04/13 v8.1 (WaS)
 ))
-(c:/texlive/2022/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
-File: l3backend-pdftex.def 2022-02-07 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count360
-\l__pdf_internal_box=\box110
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def
+File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count372
+\l__pdf_internal_box=\box112
 )
-(./perm_covariates_22.aux)
+No file perm_covariates_22.aux.
 \openout1 = `perm_covariates_22.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 60.
@@ -1056,7 +1174,6 @@ LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 60.
 LaTeX Font Info:    ... okay on input line 60.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 60.
 LaTeX Font Info:    ... okay on input line 60.
-
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
 *geometry* verbose mode - [ preamble ] result:
@@ -1091,46 +1208,33 @@ LaTeX Font Info:    ... okay on input line 60.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-(c:/texlive/2022/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count361
-\scratchdimen=\dimen328
-\scratchbox=\box111
-\nofMPsegments=\count362
-\nofMParguments=\count363
-\everyMPshowfont=\toks55
-\MPscratchCnt=\count364
-\MPscratchDim=\dimen329
-\MPnumerator=\count365
-\makeMPintoPDFobject=\count366
-\everyMPtoPDFconversion=\toks56
-) (c:/texlive/2022/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+\scratchcounter=\count373
+\scratchdimen=\dimen331
+\scratchbox=\box113
+\nofMPsegments=\count374
+\nofMParguments=\count375
+\everyMPshowfont=\toks56
+\MPscratchCnt=\count376
+\MPscratchDim=\dimen332
+\MPnumerator=\count377
+\makeMPintoPDFobject=\count378
+\everyMPtoPDFconversion=\toks57
+)
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 85.
 
-(c:/texlive/2022/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
-File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
-e
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
 Package hyperref Info: Link coloring OFF on input line 60.
-
-(c:/texlive/2022/texmf-dist/tex/latex/hyperref/nameref.sty
-Package: nameref 2021-04-02 v2.47 Cross-referencing by name of section
-
-(c:/texlive/2022/texmf-dist/tex/latex/refcount/refcount.sty
-Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
-)
-(c:/texlive/2022/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
-Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
-)
-\c@section@level=\count367
-)
-LaTeX Info: Redefining \ref on input line 60.
-LaTeX Info: Redefining \pageref on input line 60.
-LaTeX Info: Redefining \nameref on input line 60.
-
-(./perm_covariates_22.out) (./perm_covariates_22.out)
 \@outlinefile=\write8
 \openout8 = `perm_covariates_22.out'.
 
@@ -1193,30 +1297,30 @@ LaTeX Font Info:    Overwriting symbol font `boldpureletters' in version `bold'
 (Font)                  OT1/mathkerncmss/bx/sl --> OT1/cmbr/bx/it on input line
  60.
 
-(c:/texlive/2022/texmf-dist/tex/latex/translator/translator-basic-dictionary-En
-glish.dict
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-b
+asic-dictionary-English.dict
 Dictionary: translator-basic-dictionary, Language: English 
 )
-(c:/texlive/2022/texmf-dist/tex/latex/translator/translator-bibliography-dictio
-nary-English.dict
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-b
+ibliography-dictionary-English.dict
 Dictionary: translator-bibliography-dictionary, Language: English 
 )
-(c:/texlive/2022/texmf-dist/tex/latex/translator/translator-environment-diction
-ary-English.dict
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-e
+nvironment-dictionary-English.dict
 Dictionary: translator-environment-dictionary, Language: English 
 )
-(c:/texlive/2022/texmf-dist/tex/latex/translator/translator-months-dictionary-E
-nglish.dict
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-m
+onths-dictionary-English.dict
 Dictionary: translator-months-dictionary, Language: English 
 )
-(c:/texlive/2022/texmf-dist/tex/latex/translator/translator-numbers-dictionary-
-English.dict
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-n
+umbers-dictionary-English.dict
 Dictionary: translator-numbers-dictionary, Language: English 
 )
-(c:/texlive/2022/texmf-dist/tex/latex/translator/translator-theorem-dictionary-
-English.dict
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-t
+heorem-dictionary-English.dict
 Dictionary: translator-theorem-dictionary, Language: English 
-) (./perm_covariates_22.nav)
+) (perm_covariates_22.nav)
 LaTeX Font Info:    Font shape `OT1/cmbr/b/n' in size <6> not available
 (Font)              Font shape `OT1/cmbr/bx/n' tried instead on input line 60.
 
@@ -1228,32 +1332,53 @@ LaTeX Font Info:    Font shape `OT1/cmbr/b/n' in size <10.95> not available
 (Font)              Font shape `OT1/cmbr/bx/n' tried instead on input line 66.
 LaTeX Font Info:    Font shape `OT1/cmbr/b/n' in size <14.4> not available
 (Font)              Font shape `OT1/cmbr/bx/n' tried instead on input line 66.
+
+
 LaTeX Font Info:    Font shape `OT1/cmbr/b/n' in size <4> not available
 (Font)              Font shape `OT1/cmbr/bx/n' tried instead on input line 66.
 
 LaTeX Font Warning: Font shape `OT1/cmbr/bx/n' in size <4> not available
 (Font)              Font shape `OT1/cmbr/m/n' tried instead on input line 66.
 
-<figures_perm_covariates/logoUnipd.jpg, id=21, 377.4903pt x 375.3222pt>
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 66.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
-[1
 
-{c:/texlive/2022/texmf-var/fonts/map/pdftex/updmap/pdftex.map} <./figures_perm_
-covariates/logoUnipd.jpg>]
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 66.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.66 \end{frame}
+                
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+LaTeX Font Info:    Trying to load font information for OT1+cmtl on input line 
+66.
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/cmbright\ot1cmtl.fd
+File: ot1cmtl.fd 2005/04/13 v8.1 (WaS)
+)
+
+LaTeX Font Warning: Font shape `OT1/cmtl/b/n' undefined
+(Font)              using `OT1/cmtl/m/n' instead on input line 66.
+
+[1{C:/Users/admin/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}
+
+]
 LaTeX Font Info:    Trying to load font information for OML+cmbrm on input line
  87.
 
-(c:/texlive/2022/texmf-dist/tex/latex/cmbright/omlcmbrm.fd
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/cmbright\omlcmbrm.fd
 File: omlcmbrm.fd 2005/04/13 v8.1 (WaS)
 )
 LaTeX Font Info:    Trying to load font information for OMS+cmbrs on input line
  87.
 
-(c:/texlive/2022/texmf-dist/tex/latex/cmbright/omscmbrs.fd
+(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/cmbright\omscmbrs.fd
 File: omscmbrs.fd 2005/04/13 v8.1 (WaS)
 )
 LaTeX Font Info:    Font shape `OT1/cmbr/m/it' in size <10.95> not available
@@ -1275,25 +1400,33 @@ LaTeX Font Warning: Font shape `OT1/cmbr/bx/it' in size <8> not available
 LaTeX Font Warning: Font shape `OT1/cmbr/bx/it' in size <6> not available
 (Font)              Font shape `OT1/cmbr/m/n' tried instead on input line 87.
 
-LaTeX Font Info:    Trying to load font information for OT1+cmtl on input line 
-87.
-(c:/texlive/2022/texmf-dist/tex/latex/cmbright/ot1cmtl.fd
-File: ot1cmtl.fd 2005/04/13 v8.1 (WaS)
-)
 LaTeX Font Info:    Font shape `OT1/cmbr/b/n' in size <17.28> not available
 (Font)              Font shape `OT1/cmbr/bx/n' tried instead on input line 87.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 87.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [2
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 87.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.87 \end{frame}
+                
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[2
 
 ]
 \openout4 = `perm_covariates_22.vrb'.
 
-
-(./perm_covariates_22.vrb
+ (perm_covariates_22.vrb
 LaTeX Font Info:    Font shape `OT1/cmbr/m/it' in size <10> not available
 (Font)              Font shape `OT1/cmbr/m/sl' tried instead on input line 11.
 LaTeX Font Info:    Font shape `OT1/cmbr/m/it' in size <7> not available
@@ -1310,25 +1443,51 @@ LaTeX Font Warning: Font shape `OT1/cmbr/bx/it' in size <5> not available
 (Font)              Font shape `OT1/cmbr/m/n' tried instead on input line 11.
 
 )
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 130.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [3
 
-] (./perm_covariates_22.vrb)
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 130.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [4
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 130.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.130 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[3
+
+] (perm_covariates_22.vrb)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 130.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.130 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[4
 
 ]
 \openout4 = `perm_covariates_22.vrb'.
 
- (./perm_covariates_22.vrb
+ (perm_covariates_22.vrb
 LaTeX Font Info:    Font shape `OT1/cmbr/b/n' in size <8> not available
 (Font)              Font shape `OT1/cmbr/bx/n' tried instead on input line 4.
 
@@ -1361,106 +1520,256 @@ LaTeX Font Warning: Font shape `OT1/cmbr/bx/n' in size <6> not available
 LaTeX Font Info:    Font shape `OT1/cmbr/b/it' in size <10.95> not available
 (Font)              Font shape `OT1/cmbr/bx/n' tried instead on input line 21.
 )
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 157.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [5
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 157.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.157 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[5
 
 ]
 \openout4 = `perm_covariates_22.vrb'.
 
- (./perm_covariates_22.vrb)
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 186.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [6
+ (perm_covariates_22.vrb)
 
-] (./perm_covariates_22.vrb)
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 186.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [7
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 186.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.186 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[6
+
+] (perm_covariates_22.vrb)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 186.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.186 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[7
+
+] (perm_covariates_22.vrb)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 186.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.186 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[8
 
 ]
-(./perm_covariates_22.vrb)
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 186.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [8
+
+! LaTeX Error: File `figures_perm_covariates/typeI' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.227 \end{frame}
+                 
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 227.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.227 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[9
 
 ]
-<figures_perm_covariates/typeI.pdf, id=246, 505.89pt x 504.88625pt>
-File: figures_perm_covariates/typeI.pdf Graphic file (type pdf)
-<use figures_perm_covariates/typeI.pdf>
-Package pdftex.def Info: figures_perm_covariates/typeI.pdf  used on input line 
-227.
-(pdftex.def)             Requested size: 199.56575pt x 199.16928pt.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 227.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [9
 
- <./figures_perm_covariates/typeI.pdf>]
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 249.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 249.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.249 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
 
 [10
 
 ]
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 306.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [11
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 306.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.306 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[11
 
 ]
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 306.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [12
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 306.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.306 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[12
 
 ]
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 306.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [13
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 306.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.306 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[13
 
 ]
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 306.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [14
 
-] (./perm_covariates_22.toc
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 306.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.306 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[14
+
+] (perm_covariates_22.toc
 LaTeX Font Info:    Font shape `OT1/cmbr/b/n' in size <10> not available
 (Font)              Font shape `OT1/cmbr/bx/n' tried instead on input line 2.
 )
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 310.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [15
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 310.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.310 ...tion{Dealing with dependence among tests}
+                                                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[15
 
 ]
 LaTeX Font Info:    Freeze math alphabet allocation in version normal.
@@ -1511,12 +1820,26 @@ LaTeX Font Info:    Undo math alphabet allocation in version normal on input li
 ne 342.
 LaTeX Font Info:    Undo math alphabet allocation in version normal on input li
 ne 342.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 342.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [16
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 342.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.342 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[16
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -1567,18 +1890,31 @@ LaTeX Font Info:    Undo math alphabet allocation in version normal on input li
 ne 342.
 LaTeX Font Info:    Undo math alphabet allocation in version normal on input li
 ne 342.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 342.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [17
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 342.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.342 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[17
 
 ]
 \openout4 = `perm_covariates_22.vrb'.
 
-
-(./perm_covariates_22.vrb
+ (perm_covariates_22.vrb
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 4.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -1590,14 +1926,27 @@ ine 7.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 9.
 )
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 378.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [18
 
-] (./perm_covariates_22.vrb
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 378.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.378 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[18
+
+] (perm_covariates_22.vrb
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 4.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -1609,139 +1958,268 @@ ine 7.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 9.
 )
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 378.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [19
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 378.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.378 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[19
+
+] (perm_covariates_22.vrb
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
+ine 4.
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
+ine 4.
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
+ine 5.
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
+ine 7.
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
+ine 9.
+)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 378.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.378 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[20
 
 ]
-(./perm_covariates_22.vrb
-LaTeX Font Info:    No math alphabet change to frozen version normal on input l
-ine 4.
-LaTeX Font Info:    No math alphabet change to frozen version normal on input l
-ine 4.
-LaTeX Font Info:    No math alphabet change to frozen version normal on input l
-ine 5.
-LaTeX Font Info:    No math alphabet change to frozen version normal on input l
-ine 7.
-LaTeX Font Info:    No math alphabet change to frozen version normal on input l
-ine 9.
-)
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 378.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [20
 
-]
-<figures_perm_covariates/bonferroni.pdf, id=559, 614.295pt x 794.97pt>
-File: figures_perm_covariates/bonferroni.pdf Graphic file (type pdf)
-<use figures_perm_covariates/bonferroni.pdf>
-Package pdftex.def Info: figures_perm_covariates/bonferroni.pdf  used on input 
+! LaTeX Error: File `figures_perm_covariates/bonferroni' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.414 \end{frame}
+                 
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
+ine 414.
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
+ine 414.
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
+ine 414.
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
+ine 414.
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
+ine 414.
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
+ine 414.
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
+ine 414.
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
+ine 414.
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
+ine 414.
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
+ine 414.
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
 line 414.
-(pdftex.def)             Requested size: 172.00142pt x 222.59007pt.
 
-Overfull \hbox (33.72192pt too wide) in paragraph at lines 414--414
-[][]  
- []
 
-LaTeX Font Info:    No math alphabet change to frozen version normal on input l
-ine 414.
-LaTeX Font Info:    No math alphabet change to frozen version normal on input l
-ine 414.
-LaTeX Font Info:    No math alphabet change to frozen version normal on input l
-ine 414.
-LaTeX Font Info:    No math alphabet change to frozen version normal on input l
-ine 414.
-LaTeX Font Info:    No math alphabet change to frozen version normal on input l
-ine 414.
-LaTeX Font Info:    No math alphabet change to frozen version normal on input l
-ine 414.
-LaTeX Font Info:    No math alphabet change to frozen version normal on input l
-ine 414.
-LaTeX Font Info:    No math alphabet change to frozen version normal on input l
-ine 414.
-LaTeX Font Info:    No math alphabet change to frozen version normal on input l
-ine 414.
-LaTeX Font Info:    No math alphabet change to frozen version normal on input l
-ine 414.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 414.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.414 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
 [21
 
- <./figures_perm_covariates/bonferroni.pdf>]
+]
 \openout4 = `perm_covariates_22.vrb'.
 
- (./perm_covariates_22.vrb)
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 435.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
+ (perm_covariates_22.vrb)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 435.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.435 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
 
 [22
 
-] (./perm_covariates_22.vrb)
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 435.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [23
+] (perm_covariates_22.vrb)
 
-] (./perm_covariates_22.vrb)
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 435.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [24
 
-]
-(./perm_covariates_22.vrb)
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 435.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [25
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 435.
 
-] (./perm_covariates_22.vrb)
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 435.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [26
 
-]
-(./perm_covariates_22.vrb)
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 435.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [27
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
 
-] (./perm_covariates_22.toc)
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 483.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [28
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.435 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[23
+
+] (perm_covariates_22.vrb)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 435.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.435 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[24
+
+] (perm_covariates_22.vrb)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 435.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.435 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[25
+
+] (perm_covariates_22.vrb)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 435.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.435 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[26
+
+] (perm_covariates_22.vrb)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 435.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.435 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[27
+
+] (perm_covariates_22.toc)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 483.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.483 \section{Confounding}
+                           
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[28
 
 ]
 \openout4 = `perm_covariates_22.vrb'.
 
-
-(./perm_covariates_22.vrb
+ (perm_covariates_22.vrb
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 4.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -1806,17 +2284,30 @@ Overfull \hbox (8.07509pt too wide) detected at line 40
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 40.
 )
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 527.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [29
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 527.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.527 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[29
 
 ]
 \openout4 = `perm_covariates_22.vrb'.
 
- (./perm_covariates_22.vrb
+ (perm_covariates_22.vrb
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 5.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -1866,12 +2357,25 @@ ine 22.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 23.
 )
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 584.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [30
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 584.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.584 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[30
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -1890,32 +2394,57 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 601.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 601.
-<figures_perm_covariates/falsenegative.pdf, id=820, 794.97pt x 614.295pt>
-File: figures_perm_covariates/falsenegative.pdf Graphic file (type pdf)
-<use figures_perm_covariates/falsenegative.pdf>
-Package pdftex.def Info: figures_perm_covariates/falsenegative.pdf  used on inp
-ut line 601.
-(pdftex.def)             Requested size: 158.99118pt x 122.85681pt.
-<figures_perm_covariates/falsepositive.pdf, id=821, 794.97pt x 614.295pt>
-File: figures_perm_covariates/falsepositive.pdf Graphic file (type pdf)
-<use figures_perm_covariates/falsepositive.pdf>
-Package pdftex.def Info: figures_perm_covariates/falsepositive.pdf  used on inp
-ut line 601.
-(pdftex.def)             Requested size: 158.99118pt x 122.85681pt.
 
-Overfull \hbox (10.69249pt too wide) in paragraph at lines 601--601
-[][][]  
- []
 
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 601.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
+! LaTeX Error: File `figures_perm_covariates/falsenegative' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.601 \end{frame}
+                 
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: File `figures_perm_covariates/falsepositive' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.601 \end{frame}
+                 
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 601.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.601 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
 [31
 
- <./figures_perm_covariates/falsenegative.pdf> <./figures_perm_covariates/false
-positive.pdf>]
+]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 622.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -1926,12 +2455,26 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 622.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 622.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 622.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [32
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 622.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.622 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[32
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -1980,17 +2523,31 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 649.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 649.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 649.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [33
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 649.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.649 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[33
 
 ]
 \openout4 = `perm_covariates_22.vrb'.
 
- (./perm_covariates_22.vrb
+ (perm_covariates_22.vrb
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 3.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2003,24 +2560,43 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 13.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 21.
-<figures_perm_covariates/Preg.pdf, id=913, 578.16pt x 578.16pt>
-File: figures_perm_covariates/Preg.pdf Graphic file (type pdf)
-<use figures_perm_covariates/Preg.pdf>
-Package pdftex.def Info: figures_perm_covariates/Preg.pdf  used on input line 2
-3.
-(pdftex.def)             Requested size: 173.44933pt x 173.44933pt.
-)
-Overfull \vbox (9.13504pt too high) detected at line 704
- []
 
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 704.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
+
+! LaTeX Error: File `figures_perm_covariates/Preg' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.23 ...s[scale=.30]{figures_perm_covariates/Preg}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 704.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.704 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
 [34
 
- <./figures_perm_covariates/Preg.pdf>] (./perm_covariates_22.vrb
+] (perm_covariates_22.vrb
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 3.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2033,107 +2609,222 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 13.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 21.
-File: figures_perm_covariates/Preg.pdf Graphic file (type pdf)
-<use figures_perm_covariates/Preg.pdf>
-Package pdftex.def Info: figures_perm_covariates/Preg.pdf  used on input line 2
-3.
-(pdftex.def)             Requested size: 173.44933pt x 173.44933pt.
-)
-Overfull \vbox (9.13504pt too high) detected at line 704
- []
 
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 704.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
+
+! LaTeX Error: File `figures_perm_covariates/Preg' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.23 ...s[scale=.30]{figures_perm_covariates/Preg}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 704.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.704 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
 [35
 
 ]
 \openout4 = `perm_covariates_22.vrb'.
 
- (./perm_covariates_22.vrb
+ (perm_covariates_22.vrb
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 4.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 5.
 )
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 717.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [36
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 717.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.717 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[36
 
 ]
 \openout4 = `perm_covariates_22.vrb'.
 
- (./perm_covariates_22.vrb
+ (perm_covariates_22.vrb
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 5.
-<figures_perm_covariates/Pind2sample.pdf, id=996, 578.16pt x 578.16pt>
-File: figures_perm_covariates/Pind2sample.pdf Graphic file (type pdf)
-<use figures_perm_covariates/Pind2sample.pdf>
-Package pdftex.def Info: figures_perm_covariates/Pind2sample.pdf  used on input
- line 7.
-(pdftex.def)             Requested size: 202.35902pt x 202.35902pt.
-)
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 729.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [37
 
- <./figures_perm_covariates/Pind2sample.pdf>] (./perm_covariates_22.vrb
+
+! LaTeX Error: File `figures_perm_covariates/Pind2sample' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.7 ...e=.35]{figures_perm_covariates/Pind2sample}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 729.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.729 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[37
+
+] (perm_covariates_22.vrb
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 5.
-File: figures_perm_covariates/Pind2sample.pdf Graphic file (type pdf)
-<use figures_perm_covariates/Pind2sample.pdf>
-Package pdftex.def Info: figures_perm_covariates/Pind2sample.pdf  used on input
- line 7.
-(pdftex.def)             Requested size: 202.35902pt x 202.35902pt.
+
+
+! LaTeX Error: File `figures_perm_covariates/Pind2sample' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.7 ...e=.35]{figures_perm_covariates/Pind2sample}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
 )
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 729.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [38
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 729.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.729 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[38
 
 ]
 \openout4 = `perm_covariates_22.vrb'.
 
+ (perm_covariates_22.vrb)
 
-(./perm_covariates_22.vrb)
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 744.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [39
 
-] (./perm_covariates_22.vrb)
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 744.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [40
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 744.
 
-]
-(./perm_covariates_22.vrb)
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 744.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [41
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.744 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[39
+
+] (perm_covariates_22.vrb)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 744.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.744 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[40
+
+] (perm_covariates_22.vrb)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 744.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.744 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[41
 
 ]
 \openout4 = `perm_covariates_22.vrb'.
 
- (./perm_covariates_22.vrb
+ (perm_covariates_22.vrb
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 5.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2156,24 +2847,43 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 10.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 15.
-<figures_perm_covariates/Ppair2sample.pdf, id=1130, 578.16pt x 578.16pt>
-File: figures_perm_covariates/Ppair2sample.pdf Graphic file (type pdf)
-<use figures_perm_covariates/Ppair2sample.pdf>
-Package pdftex.def Info: figures_perm_covariates/Ppair2sample.pdf  used on inpu
-t line 17.
-(pdftex.def)             Requested size: 144.53964pt x 144.53964pt.
-)
-Overfull \vbox (6.11713pt too high) detected at line 767
- []
 
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 767.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
+
+! LaTeX Error: File `figures_perm_covariates/Ppair2sample' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.17 ....25]{figures_perm_covariates/Ppair2sample}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 767.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.767 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
 [42
 
- <./figures_perm_covariates/Ppair2sample.pdf>] (./perm_covariates_22.vrb
+] (perm_covariates_22.vrb
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 5.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2196,26 +2906,46 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 10.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 15.
-File: figures_perm_covariates/Ppair2sample.pdf Graphic file (type pdf)
-<use figures_perm_covariates/Ppair2sample.pdf>
-Package pdftex.def Info: figures_perm_covariates/Ppair2sample.pdf  used on inpu
-t line 17.
-(pdftex.def)             Requested size: 144.53964pt x 144.53964pt.
-)
-Overfull \vbox (6.11713pt too high) detected at line 767
- []
 
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 767.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
+
+! LaTeX Error: File `figures_perm_covariates/Ppair2sample' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.17 ....25]{figures_perm_covariates/Ppair2sample}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 767.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.767 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
 [43
 
 ]
 \openout4 = `perm_covariates_22.vrb'.
 
- (./perm_covariates_22.vrb
+ (perm_covariates_22.vrb
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 4.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2233,14 +2963,27 @@ ine 8.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 14.
 )
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 789.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [44
 
-] (./perm_covariates_22.vrb
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 789.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.789 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[44
+
+] (perm_covariates_22.vrb
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 4.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2258,55 +3001,111 @@ ine 8.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 14.
 )
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 789.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [45
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 789.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.789 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[45
 
 ]
 \openout4 = `perm_covariates_22.vrb'.
 
+ (perm_covariates_22.vrb
 
-(./perm_covariates_22.vrb
-<figures_perm_covariates/simTypeIHomo.pdf, id=1239, 505.89pt x 505.89pt>
-File: figures_perm_covariates/simTypeIHomo.pdf Graphic file (type pdf)
-<use figures_perm_covariates/simTypeIHomo.pdf>
-Package pdftex.def Info: figures_perm_covariates/simTypeIHomo.pdf  used on inpu
-t line 2.
-(pdftex.def)             Requested size: 151.76816pt x 151.76816pt.
-<figures_perm_covariates/simPowerHomo.pdf, id=1240, 505.89pt x 505.89pt>
-File: figures_perm_covariates/simPowerHomo.pdf Graphic file (type pdf)
-<use figures_perm_covariates/simPowerHomo.pdf>
-Package pdftex.def Info: figures_perm_covariates/simPowerHomo.pdf  used on inpu
-t line 3.
-(pdftex.def)             Requested size: 151.76816pt x 151.76816pt.
+! LaTeX Error: File `figures_perm_covariates/simTypeIHomo' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.2 ...e=.3]{figures_perm_covariates/simTypeIHomo}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: File `figures_perm_covariates/simPowerHomo' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 ...e=.3]{figures_perm_covariates/simPowerHomo}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
 )
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 795.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [46
 
- <./figures_perm_covariates/simTypeIHomo.pdf> <./figures_perm_covariates/simPow
-erHomo.pdf>]
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 795.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.795 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[46
+
+]
 \openout4 = `perm_covariates_22.vrb'.
 
- (./perm_covariates_22.vrb
-<figures_perm_covariates/simTypeIHetero.pdf, id=1280, 505.89pt x 505.89pt>
-File: figures_perm_covariates/simTypeIHetero.pdf Graphic file (type pdf)
-<use figures_perm_covariates/simTypeIHetero.pdf>
-Package pdftex.def Info: figures_perm_covariates/simTypeIHetero.pdf  used on in
-put line 2.
-(pdftex.def)             Requested size: 151.76816pt x 151.76816pt.
-<figures_perm_covariates/simPowerHetero.pdf, id=1281, 505.89pt x 505.89pt>
-File: figures_perm_covariates/simPowerHetero.pdf Graphic file (type pdf)
-<use figures_perm_covariates/simPowerHetero.pdf>
-Package pdftex.def Info: figures_perm_covariates/simPowerHetero.pdf  used on in
-put line 3.
-(pdftex.def)             Requested size: 151.76816pt x 151.76816pt.
+ (perm_covariates_22.vrb
+
+! LaTeX Error: File `figures_perm_covariates/simTypeIHetero' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.2 ....3]{figures_perm_covariates/simTypeIHetero}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+! LaTeX Error: File `figures_perm_covariates/simPowerHetero' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 ....3]{figures_perm_covariates/simPowerHetero}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 6.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2314,18 +3113,30 @@ ine 6.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 8.
 )
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 807.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [47
 
- <./figures_perm_covariates/simTypeIHetero.pdf> <./figures_perm_covariates/simP
-owerHetero.pdf>]
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 807.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.807 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[47
+
+]
 \openout4 = `perm_covariates_22.vrb'.
 
- (./perm_covariates_22.vrb
+ (perm_covariates_22.vrb
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 4.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2345,17 +3156,30 @@ ine 9.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 16.
 )
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 853.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [48
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 853.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.853 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[48
 
 ]
 \openout4 = `perm_covariates_22.vrb'.
 
- (./perm_covariates_22.vrb
+ (perm_covariates_22.vrb
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 6.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2407,23 +3231,49 @@ ine 24.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 25.
 )
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 883.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [49
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 883.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.883 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[49
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 898.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 898.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 898.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 898.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.898 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
 
 [50
 
@@ -2432,34 +3282,71 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 898.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 898.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 898.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [51
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 898.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.898 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[51
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 898.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 898.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 898.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [52
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 898.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.898 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[52
 
 ]
 \openout4 = `perm_covariates_22.vrb'.
 
- (./perm_covariates_22.vrb
-File: figures_perm_covariates/Preg.pdf Graphic file (type pdf)
-<use figures_perm_covariates/Preg.pdf>
-Package pdftex.def Info: figures_perm_covariates/Preg.pdf  used on input line 3
-.
-(pdftex.def)             Requested size: 231.2599pt x 231.2599pt.
+ (perm_covariates_22.vrb
+
+! LaTeX Error: File `figures_perm_covariates/Preg' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 ...cs[scale=.40]{figures_perm_covariates/Preg}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
 )
 LaTeX Font Info:    Font shape `OT1/cmbr/m/it' in size <17.28> not available
 (Font)              Font shape `OT1/cmbr/m/sl' tried instead on input line 905.
@@ -2472,12 +3359,26 @@ LaTeX Font Info:    Font shape `OT1/cmbr/b/n' in size <12> not available
 
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 905.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 905.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [53
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 905.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.905 \end{frame}
+                 
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[53
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2534,12 +3435,26 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1019.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1019.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1019.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [54
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1019.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1019 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[54
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2596,12 +3511,26 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1019.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1019.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1019.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [55
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1019.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1019 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[55
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2658,12 +3587,26 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1019.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1019.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1019.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [56
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1019.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1019 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[56
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2710,11 +3653,25 @@ ine 1041.
 Overfull \vbox (7.13324pt too high) detected at line 1041
  []
 
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1041.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1041.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1041 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
 [57
 
 ]
@@ -2734,12 +3691,26 @@ LaTeX Font Info:    Undo math alphabet allocation in version normal on input li
 ne 1057.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1057.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1057.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [58
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1057.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1057 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[58
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2752,12 +3723,26 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1093.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1093.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1093.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [59
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1093.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1093 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[59
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2770,12 +3755,26 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1093.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1093.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1093.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [60
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1093.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1093 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[60
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2788,12 +3787,26 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1093.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1093.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1093.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [61
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1093.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1093 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[61
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2806,12 +3819,26 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1093.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1093.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1093.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [62
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1093.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1093 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[62
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2826,12 +3853,26 @@ LaTeX Font Info:    Undo math alphabet allocation in version normal on input li
 ne 1107.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1107.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1107.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [63
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1107.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1107 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[63
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2846,12 +3887,26 @@ LaTeX Font Info:    Undo math alphabet allocation in version normal on input li
 ne 1107.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1107.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1107.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [64
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1107.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1107 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[64
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2876,12 +3931,26 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1132.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1132.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1132.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [65
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1132.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1132 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[65
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2906,12 +3975,26 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1132.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1132.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1132.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [66
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1132.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1132 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[66
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2936,12 +4019,26 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1132.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1132.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1132.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [67
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1132.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1132 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[67
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -2966,125 +4063,223 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1132.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1132.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1132.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [68
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1132.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1132 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[68
 
 ]
 \openout4 = `perm_covariates_22.vrb'.
 
+ (perm_covariates_22.vrb
 
-(./perm_covariates_22.vrb
-<figures_perm_covariates/compareRaw.pdf, id=1858, 216.81pt x 252.945pt>
-File: figures_perm_covariates/compareRaw.pdf Graphic file (type pdf)
-<use figures_perm_covariates/compareRaw.pdf>
-Package pdftex.def Info: figures_perm_covariates/compareRaw.pdf  used on input 
-line 3.
-(pdftex.def)             Requested size: 173.44823pt x 202.35626pt.
-<figures_perm_covariates/compareAdj.pdf, id=1859, 216.81pt x 252.945pt>
-File: figures_perm_covariates/compareAdj.pdf Graphic file (type pdf)
-<use figures_perm_covariates/compareAdj.pdf>
-Package pdftex.def Info: figures_perm_covariates/compareAdj.pdf  used on input 
-line 3.
-(pdftex.def)             Requested size: 173.44823pt x 202.35626pt.
+LaTeX Warning: File `figures_perm_covariates/compareRaw.pdf' not found on input
+ line 3.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/compareRaw.pdf' not f
+ound: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 ..._covariates/compareRaw.pdf}\includegraphics
+                                                  [scale=.8]{figures_perm_co...
+
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+LaTeX Warning: File `figures_perm_covariates/compareAdj.pdf' not found on input
+ line 3.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/compareAdj.pdf' not f
+ound: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 ....8]{figures_perm_covariates/compareAdj.pdf}
+                                                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
 )
-Overfull \hbox (39.60658pt too wide) in paragraph at lines 3--1180
-[][][]  
- []
 
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1180.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1180.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1180 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
 [69
 
- <./figures_perm_covariates/compareRaw.pdf> <./figures_perm_covariates/compareA
-dj.pdf>]
+]
 \openout4 = `perm_covariates_22.vrb'.
 
- (./perm_covariates_22.vrb
-<figures_perm_covariates/compareAdj10.pdf, id=1899, 216.81pt x 252.945pt>
-File: figures_perm_covariates/compareAdj10.pdf Graphic file (type pdf)
-<use figures_perm_covariates/compareAdj10.pdf>
-Package pdftex.def Info: figures_perm_covariates/compareAdj10.pdf  used on inpu
-t line 3.
-(pdftex.def)             Requested size: 216.80946pt x 252.94438pt.
-)
-Overfull \vbox (17.6721pt too high) detected at line 1188
- []
+ (perm_covariates_22.vrb
 
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1188.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
+LaTeX Warning: File `figures_perm_covariates/compareAdj10.pdf' not found on inp
+ut line 3.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/compareAdj10.pdf' not
+ found: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 ...]{figures_perm_covariates/compareAdj10.pdf}
+                                                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1188.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1188 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
 [70
 
- <./figures_perm_covariates/compareAdj10.pdf>]
+]
 \openout4 = `perm_covariates_22.vrb'.
 
- (./perm_covariates_22.vrb
-<figures_perm_covariates/compareFWER2.pdf, id=1932, 505.89pt x 505.89pt>
-File: figures_perm_covariates/compareFWER2.pdf Graphic file (type pdf)
-<use figures_perm_covariates/compareFWER2.pdf>
-Package pdftex.def Info: figures_perm_covariates/compareFWER2.pdf  used on inpu
-t line 3.
-(pdftex.def)             Requested size: 227.64839pt x 227.64839pt.
-)
-Overfull \vbox (0.50945pt too high) detected at line 1194
- []
+ (perm_covariates_22.vrb
 
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
-ine 1194.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
+! LaTeX Error: File `figures_perm_covariates/compareFWER2' not found.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 ...=.45]{figures_perm_covariates/compareFWER2}
+                                                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+)
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1194.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1194 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
 [71
 
- <./figures_perm_covariates/compareFWER2.pdf>]
-<figures_perm_covariates/ALL_numbers2.pdf, id=1963, 614.295pt x 794.97pt>
-File: figures_perm_covariates/ALL_numbers2.pdf Graphic file (type pdf)
-<use figures_perm_covariates/ALL_numbers2.pdf>
-Package pdftex.def Info: figures_perm_covariates/ALL_numbers2.pdf  used on inpu
-t line 1219.
-(pdftex.def)             Requested size: 153.57336pt x 198.742pt.
+]
 
-Overfull \hbox (9.14676pt too wide) in paragraph at lines 1219--1219
-[][]  
- []
+! LaTeX Error: File `figures_perm_covariates/ALL_numbers2' not found.
 
-LaTeX Font Info:    No math alphabet change to frozen version normal on input l
-ine 1219.
-<figures_perm_covariates/ALL_proportions.pdf, id=1964, 614.295pt x 794.97pt>
-File: figures_perm_covariates/ALL_proportions.pdf Graphic file (type pdf)
-<use figures_perm_covariates/ALL_proportions.pdf>
-Package pdftex.def Info: figures_perm_covariates/ALL_proportions.pdf  used on i
-nput line 1219.
-(pdftex.def)             Requested size: 153.57336pt x 198.742pt.
-
-Overfull \hbox (9.14676pt too wide) in paragraph at lines 1219--1219
-[][]  
- []
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1219 \end{frame}
+                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
 
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1219.
 
-Overfull \vbox (4.34055pt too high) detected at line 1219
- []
+! LaTeX Error: File `figures_perm_covariates/ALL_proportions' not found.
 
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1219 \end{frame}
+                  
+I could not locate the file with any of these extensions:
+.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1219.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1219.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1219 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
 [72
 
- <./figures_perm_covariates/ALL_numbers2.pdf> <./figures_perm_covariates/ALL_pr
-oportions.pdf>]
+]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1247.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -3096,16 +4291,35 @@ ine 1247.
 LaTeX Font Info:    Font shape `OT1/cmbr/b/n' in size <9> not available
 (Font)              Font shape `OT1/cmbr/bx/n' tried instead on input line 1247
 .
+LaTeX Font Info:    Font shape `OT1/cmbr/m/it' in size <9> not available
+(Font)              Font shape `OT1/cmbr/m/sl' tried instead on input line 1247
+.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1247.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1247.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1247.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [73
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1247.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1247 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[73
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -3120,12 +4334,28 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1247.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1247.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1247.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [74
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1247.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1247 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[74
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -3140,12 +4370,28 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1247.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1247.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1247.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [75
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1247.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1247 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[75
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -3160,12 +4406,28 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1247.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1247.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1247.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [76
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1247.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1247 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[76
 
 ]
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
@@ -3180,12 +4442,28 @@ LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1247.
 LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1247.
-File: figures_perm_covariates/logoUnipd.jpg Graphic file (type jpg)
-<use figures_perm_covariates/logoUnipd.jpg>
-Package pdftex.def Info: figures_perm_covariates/logoUnipd.jpg  used on input l
+LaTeX Font Info:    No math alphabet change to frozen version normal on input l
 ine 1247.
-(pdftex.def)             Requested size: 37.75124pt x 37.53441pt.
- [77
+
+
+
+LaTeX Warning: File `figures_perm_covariates/logoUnipd.jpg' not found on input 
+line 1247.
+
+
+! Package pdftex.def Error: File `figures_perm_covariates/logoUnipd.jpg' not fo
+und: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1247 \end{frame}
+                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[77
 
 ]
 \tf@nav=\write9
@@ -3197,42 +4475,74 @@ ine 1247.
 \tf@snm=\write11
 \openout11 = `perm_covariates_22.snm'.
 
- (./perm_covariates_22.aux)
+ (perm_covariates_22.aux)
+ ***********
+LaTeX2e <2024-11-01>
+L3 programming layer <2024-11-02>
+ ***********
+
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
-Package rerunfilecheck Info: File `perm_covariates_22.out' has not changed.
-(rerunfilecheck)             Checksum: CE0286600AC9471560255F26FAA9820F;328.
+
+Package rerunfilecheck Warning: File `perm_covariates_22.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+Package rerunfilecheck Info: Checksums for `perm_covariates_22.out':
+(rerunfilecheck)             Before: <no file>
+(rerunfilecheck)             After:  CE0286600AC9471560255F26FAA9820F;328.
  ) 
 Here is how much of TeX's memory you used:
- 30547 strings out of 478268
- 633256 string characters out of 5850346
- 920990 words of memory out of 5000000
- 47865 multiletter control sequences out of 15000+600000
- 500580 words of font info for 141 fonts, out of 8000000 for 9000
+ 31059 strings out of 473682
+ 658725 string characters out of 5719216
+ 1030212 words of memory out of 5000000
+ 53268 multiletter control sequences out of 15000+600000
+ 592539 words of font info for 161 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 128i,17n,122p,429b,725s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/texlive/2022/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><c:/tex
-live/2022/texmf-dist/fonts/type1/public/amsfonts/cm/cmmib10.pfb><c:/texlive/202
-2/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2022/texmf-di
-st/fonts/type1/public/amsfonts/cm/cmr8.pfb><c:/texlive/2022/texmf-dist/fonts/ty
-pe1/public/amsfonts/cm/cmss10.pfb><c:/texlive/2022/texmf-dist/fonts/type1/publi
-c/amsfonts/cm/cmss8.pfb><c:/texlive/2022/texmf-dist/fonts/type1/public/hfbright
-/hfbr10.pfb><c:/texlive/2022/texmf-dist/fonts/type1/public/hfbright/hfbr8.pfb><
-c:/texlive/2022/texmf-dist/fonts/type1/public/hfbright/hfbr9.pfb><c:/texlive/20
-22/texmf-dist/fonts/type1/public/hfbright/hfbrbs10.pfb><c:/texlive/2022/texmf-d
-ist/fonts/type1/public/hfbright/hfbrbx10.pfb><c:/texlive/2022/texmf-dist/fonts/
-type1/public/hfbright/hfbrmi10.pfb><c:/texlive/2022/texmf-dist/fonts/type1/publ
-ic/hfbright/hfbrmi8.pfb><c:/texlive/2022/texmf-dist/fonts/type1/public/hfbright
-/hfbrsl10.pfb><c:/texlive/2022/texmf-dist/fonts/type1/public/hfbright/hfbrsl17.
-pfb><c:/texlive/2022/texmf-dist/fonts/type1/public/hfbright/hfbrsl8.pfb><c:/tex
-live/2022/texmf-dist/fonts/type1/public/hfbright/hfbrsy10.pfb><c:/texlive/2022/
-texmf-dist/fonts/type1/public/hfbright/hfbrsy8.pfb><c:/texlive/2022/texmf-dist/
-fonts/type1/public/hfbright/hftl10.pfb>
-Output written on perm_covariates_22.pdf (77 pages, 1896536 bytes).
+ 128i,17n,123p,431b,733s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\admin\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi600\
+cmbrsl9.pk> <C:\Users\admin\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbrigh
+t/dpi600\cmbrsy9.pk> <C:\Users\admin\AppData\Local\MiKTeX\fonts/pk/ljfour/publi
+c/cmbright/dpi600\cmbr9.pk> <C:\Users\admin\AppData\Local\MiKTeX\fonts/pk/ljfou
+r/public/cmbright/dpi540\cmbrbx10.pk> <C:\Users\admin\AppData\Local\MiKTeX\font
+s/pk/ljfour/public/cmbright/dpi720\cmbr10.pk> <C:\Users\admin\AppData\Local\MiK
+TeX\fonts/pk/ljfour/public/cmbright/dpi600\cmbrsl17.pk> <C:\Users\admin\AppData
+\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi450\cmbr8.pk> <C:\Users\admin\
+AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi600\cmbrmi8.pk> <C:\Use
+rs\admin\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi450\cmbrsl8.pk
+> <C:\Users\admin\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi657\c
+mbrbs10.pk> <C:\Users\admin\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbrigh
+t/dpi600\cmbrbx10.pk> <C:\Users\admin\AppData\Local\MiKTeX\fonts/pk/ljfour/publ
+ic/cmbright/dpi657\cmbrmi10.pk> <C:\Users\admin\AppData\Local\MiKTeX\fonts/pk/l
+jfour/public/cmbright/dpi600\cmbrsl8.pk> <C:\Users\admin\AppData\Local\MiKTeX\f
+onts/pk/ljfour/public/cmbright/dpi600\cmbrsy8.pk> <C:\Users\admin\AppData\Local
+\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi657\cmbrbx10.pk> <C:\Users\admin\App
+Data\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi525\cmbrsl8.pk> <C:\Users\
+admin\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi600\cmbr10.pk> <C
+:\Users\admin\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi600\cmbrs
+y10.pk> <C:\Users\admin\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dp
+i525\cmbr8.pk> <C:\Users\admin\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbr
+ight/dpi600\cmbrmi10.pk> <C:\Users\admin\AppData\Local\MiKTeX\fonts/pk/ljfour/p
+ublic/cmbright/dpi600\cmtl10.pk> <C:\Users\admin\AppData\Local\MiKTeX\fonts/pk/
+ljfour/public/cmbright/dpi657\cmbrsl10.pk> <C:\Users\admin\AppData\Local\MiKTeX
+\fonts/pk/ljfour/public/cmbright/dpi657\cmtl10.pk> <C:\Users\admin\AppData\Loca
+l\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi657\cmbrsy10.pk> <C:\Users\admin\Ap
+pData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi1037\cmbrbx10.pk> <C:\Use
+rs\admin\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi600\cmbr8.pk> 
+<C:\Users\admin\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi657\cmb
+r10.pk> <C:\Users\admin\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dp
+i864\cmbrbx10.pk> <C:\Users\admin\AppData\Local\MiKTeX\fonts/pk/ljfour/public/c
+mbright/dpi241\cmtl10.pk><C:/Users/admin/AppData/Local/Programs/MiKTeX/fonts/ty
+pe1/public/amsfonts/cm/cmex10.pfb><C:/Users/admin/AppData/Local/Programs/MiKTeX
+/fonts/type1/public/amsfonts/cm/cmmib10.pfb><C:/Users/admin/AppData/Local/Progr
+ams/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/admin/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/admin/AppD
+ata/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss10.pfb><C:/Users/a
+dmin/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss8.pfb>
+Output written on perm_covariates_22.pdf (77 pages, 669584 bytes).
 PDF statistics:
- 2245 PDF objects out of 2487 (max. 8388607)
- 2067 compressed objects within 21 object streams
+ 2580 PDF objects out of 2984 (max. 8388607)
  157 named destinations out of 1000 (max. 500000)
- 149 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 43 words of extra memory for PDF output out of 10000 (max. 10000000)
 

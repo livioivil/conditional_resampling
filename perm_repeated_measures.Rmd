@@ -146,7 +146,7 @@ The test statistic is based on the mean difference $T(y)=\sum_{i=1}^n (y_{i2}-y_
 
 Since $f(y_{i1})=f(y|x=1,z=i)=f(y|x=2,z=i)=f(y_{i2})$, $d_{i}$ is symmetric.
 
-Therefore, the null hypothesis is equivalentely written as:
+Therefore, the null hypothesis is equivalently written as:
 
 \[
 \begin{aligned}
@@ -156,7 +156,7 @@ H_0:&\ f(y_i|x_i=1,z_i)=f(y_i|x_i=2,z_i) \ \forall z_i \\
 \]
 
 
-Permutantion within the observation $i$ reduces to randomly flipping the sign of $d_i$. We test for symmetry.
+Permutation within the observation $i$ reduces to randomly flipping the sign of $d_i$. We test for symmetry.
 
 **REMARK** The opposite implication is not always true: $f(d_i)=f(-d_i) \nRightarrow f(y_i|x_i=1,z_i)=f(y_i|x_i=2,z_i) \ \forall z_i$; consider the important example of $y_i\sim N(0,\Sigma(x_i,z_i))$ (i.e. the variance depends on the levels of $x_i$ and the subject $z_i$). In this case $(y_i|x_i=1,z_i)-(y_i|x_i=2,z_i)\sim N(0,\Sigma(x_i=1,z_i)+\Sigma(x_i=2,z_i))$ is still (normal and therefore) symmetric! Therefore the assumption of symmetry of the difference is broader than the assumption of exchangeability of observations within the same subject.
 
@@ -383,7 +383,7 @@ summary(npc(mod,subsets = list(ChanL=1:2,Lateral=3,Condition=4:7,
 This approach is very general, it works also when we have non-balanced and non-saturated models. For example we may like to use the values computed on each single trial and not the average. In this case, the model is not full rank and we have different number of trial in each condition.
 In this case, the test remains exact only if we can assume symmetric distribution of the errors. If this is not the case, the test become approximated. It should be noted, however that usually the speed in convergence to the exact control of the type I error is faster than for parametric (gaussian) model since the our method becomes exact whenever the distributions of the $\hat\beta_i$ become symmetric (i.e. odd moments converge to zero), while the parametric one is exact when the same distributions become normal (i.e. both even and odd moments converge to zero).
 
-Furthermore, the symmetry is the only condition, we still allow for hetheroscedastic errors between subjects. We also allow for different design matrix between subjects ($X_i\neq X_j$).
+Furthermore, the symmetry is the only condition, we still allow for heteroscedastic errors between subjects. We also allow for different design matrix between subjects ($X_i\neq X_j$).
 As an extreme and surprisingly result, we also allow for the error within subject to varies.
 
 

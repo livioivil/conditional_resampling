@@ -532,7 +532,7 @@ points(beta1, 0, lwd = 3, col = 1)
 
 **Simple Linear Parametric Model**
 
-Assume observed values distribute around true values $\beta_0 + \beta_1 X$ according to a Gaussian distribution:
+Assume observed values are distributed around true values $\beta_0 + \beta_1 X$ according to a Gaussian distribution:
 
 $Y = \text{linear part} + \text{normal error}$
 
@@ -766,7 +766,7 @@ The test statistic is based on the mean difference $T(y)=\sum_{i=1}^n (y_{i2}-y_
 
 Since $f(y_{i1})=f(y|x=1,z=i)=f(y|x=2,z=i)=f(y_{i2})$, $d_{i}$ is symmetric by definition.
 
-Therefore, the null hypothesis is equivalentely written as:
+Therefore, the null hypothesis is equivalently written as:
 
 \[
 \begin{aligned}
@@ -776,7 +776,7 @@ H_0:&\ f(y_i|x_i=1,z_i)=f(y_i|x_i=2,z_i) \ \forall z_i \\
 \]
 
 
-Permutantion within the observation $i$ reduces to randomly flipping the sign of $d_i$. We test for symmetry.
+Permutation within the observation $i$ reduces to randomly flipping the sign of $d_i$. We test for symmetry.
 
 **REMARK** The opposite implication is not always true: $f(d_i)=f(-d_i) \nRightarrow f(y_i|x_i=1,z_i)=f(y_i|x_i=2,z_i) \ \forall z_i$; consider the important example of $y_i\sim N(0,\Sigma(x_i,z_i))$ (i.e. the variance depends on the levels of $x_i$ and the subject $z_i$). In this case $(y_i|x_i=1,z_i)-(y_i|x_i=2,z_i)\sim N(0,\Sigma(x_i=1,z_i)+\Sigma(x_i=2,z_i))$ is still (normal and therefore) symmetric! Therefore the assumption of symmetry of the difference is broader than the assumption of exchangeability of observations within the same subject.
 
