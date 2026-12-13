@@ -419,36 +419,21 @@ Define the test:
 
 **Theorem**: Under $H_0$, $E_P(\phi(Y)) = \alpha$, i.e., $P(T(Y) > T^{(k)}) \leq \alpha$.
 
+
 **Proof**
 
-For each $Y \in \mathcal{Y}$, define orbit $O_Y = \{\pi Y : \pi \in \Pi\} \subseteq \mathcal{Y}$.
-
-Let $A = \{Y \in \mathcal{Y} : T(Y) > T^{(k)}(Y)\}$ be the rejection set. Under $H_0$, by group structure, $\Pi\pi = \Pi$ for all $\pi \in \Pi$, so $T^{(k)}(\pi Y) = T^{(k)}(Y)$ for all $\pi \in \Pi$. Thus:
+By construction, $\sum_{\pi \in \Pi} \phi(\pi Y)  \leq |\Pi|\alpha$. Thus:
 \[
-\#\{\pi \in \Pi : \pi Y \in A\} = \#\{\pi \in \Pi : T(\pi Y) > T^{(k)}(\pi Y)\} = \#\{\pi \in \Pi : T(\pi Y) > T^{(k)}(Y)\} \leq \alpha |O_Y|
-\]
-
-Endow orbits with inherited $\sigma$-algebra. As in Lehmann (2005, Theorem 15.2.2):
-\[
-P(Y \in A | O_Y) = \frac{|A|}{|O_Y|}
-\]
-Bounded by $\alpha$. Hence:
-\[
-P(Y \in A) = \mathbb{E}\{P(Y \in A | O_Y)\} \leq \alpha
-\]
-
-**Alternative Proof**
-
-By construction, $\sum_{\pi \in \Pi} \phi(\pi Y) = |\Pi|\alpha$. Thus:
-\[
-|\Pi|\alpha = E_P\left(\sum_{\pi \in \Pi} \phi(\pi Y)\right) = \sum_{\pi \in \Pi} E_P(\phi(\pi Y))
+|\Pi|\alpha \geq E_P\left(\sum_{\pi \in \Pi} \phi(\pi Y)\right) = \sum_{\pi \in \Pi} E_P(\phi(\pi Y))
 \]
 
 By null hypothesis: $E_P(\phi(Y)) = E_P(\phi(\pi Y))$, so:
 \[
-|\Pi|\alpha = \sum_{\pi \in \Pi} E_P(\phi(Y)) = |\Pi| E_P(\phi(Y))
+|\Pi|\alpha \geq \sum_{\pi \in \Pi} E_P(\phi(Y)) = |\Pi| E_P(\phi(Y))
 \]
-giving $E_P(\phi(Y)) = \alpha$.
+giving $E_P(\phi(Y)) \leq \alpha$.
+
+
 
 ### Further Notes on Permutation Testing
 
@@ -464,12 +449,9 @@ i.e. $\mathcal{O} = \{\text{all permutations of observed data } \mathbf{y}\} = \
 Therefore the $\mathcal{O}$ is a set of samples in $\mathcal{Y}$ sharing the same likelihood under the null hypothesis: 
 $\mathcal{O} = \{\pi \mathbf{y}: f_{H_0}(\pi \mathbf{y}) = f_{H_0}(\mathbf{y})\}$
 
-($|\mathcal{O}|$ = number of elements)
-
-With exchangeability:
 
 
-**Proof Intuition** (alternative Type I error control proof):
+**Intuition** (alternative to proof of Theorem for Type I error control)
 
 \[
 f(\mathbf{y}|\mathcal{O}) = \frac{f(\mathbf{y} \cap \mathcal{O})}{f(\mathcal{O})} = \frac{f(\mathbf{y})}{f(\mathcal{O})} = \frac{f(\mathbf{y})}{f(\cup_{y \in \mathcal{O}} y)} = \frac{1}{|\mathcal{O}|} \ \forall \ \mathbf{y} \in \mathcal{O}
@@ -486,6 +468,24 @@ E(\phi(Y)|\mathbf{y} \in \mathcal{O}, H_0) &= P(T(\mathbf{y}) > T^{(k)} | \mathb
 
 Then:
 $E(\phi(\mathbf{y})) = \int_P E(\phi(\mathbf{y})|\mathbf{y} \in \mathcal{O}, H_0) d\mathbf{y}$
+
+**Alternative Proof** (intuition made formal)
+
+For each $Y \in \mathcal{Y}$, define orbit $O_Y = \{\pi Y : \pi \in \Pi\} \subseteq \mathcal{Y}$.
+
+Let $A = \{Y \in \mathcal{Y} : T(Y) > T^{(k)}(Y)\}$ be the rejection set. Under $H_0$, by group structure, $\Pi\pi = \Pi$ for all $\pi \in \Pi$, so $T^{(k)}(\pi Y) = T^{(k)}(Y)$ for all $\pi \in \Pi$. Thus:
+\[
+\#\{\pi \in \Pi : \pi Y \in A\} = \#\{\pi \in \Pi : T(\pi Y) > T^{(k)}(\pi Y)\} = \#\{\pi \in \Pi : T(\pi Y) > T^{(k)}(Y)\} \leq \alpha |\Pi|
+\]
+
+Endow orbits with inherited $\sigma$-algebra. As in Lehmann & Romano, 2006 (Theorem 15.2.2):
+\[
+P(Y \in A | O_Y) = \frac{|A \cap O_Y|}{|O_Y|}  = \frac{|A|}{|O_Y|}
+\]
+Bounded by $\alpha$. Hence:
+\[
+P_\mathcal{Y}(Y \in A) = \mathbb{E}_\mathcal{Y}\{P(Y \in A | O_Y)\} \leq \alpha
+\]
 
 #### Independence vs exchangeability 
 

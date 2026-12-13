@@ -64,19 +64,21 @@ generalized linear mixed models. *Stat Comput* 24, 941–952.
 
 ```{r}
 
-n=20
+n=10
 y=rnorm(n)
 
 FLIPS=flipscores:::.make_flips(n,1000)
 head(FLIPS)
 Tstat=FLIPS%*%y
-flipscores:::.t2p(Tstat)
+head(flipscores:::.t2p(Tstat))
 
 MCMC=10000
 Y=matrix(rnorm(n*MCMC),n,MCMC)
 Tstat=FLIPS%*%Y
 p.values=apply(Tstat,2,flipscores:::.t2p)
 mean(p.values<.05)
+
+plot.ecdf(p.values,asp=1);abline(0,1,col=2)
 
 
 #########
@@ -95,7 +97,7 @@ p.values_param=t.test.light(Y)
 mean(p.values<.05)
 mean(p.values_param<.05)
 
-plot.ecdf(p.values);plot.ecdf(p.values_param,add=TRUE,col=3);abline(0,1,col=2)
+plot.ecdf(p.values,asp=1);plot.ecdf(p.values_param,add=TRUE,col=3);abline(0,1,col=2)
 ```
 
 ## An alternative approach
